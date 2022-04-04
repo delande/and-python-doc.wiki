@@ -13,7 +13,7 @@ spectral function, total transmission across a sample,
 giving access to the localization length for the non-interacting (Schroedinger) 
 system. It is aimed at computing quantities averaged over disorder realizations,
 although it can also provide the statistical distributions of some quantities.
-The present version works in arbitrary dimension.
+The present version should work in arbitrary dimension, although it has been tested only in dimensions 1, 2 and 3.
 
 # How does it work?
 The Schroedinger or Gross-Pitaevskii is discretized on a regular grid in
@@ -23,4 +23,6 @@ could be easily added.
 The resulting discretized Hamiltonian is a sparse matrix (tridiagonal in 1D),
 which can be efficiently manipulated.
 For the Gross-Pitaevskii, the additional nonlinear term is purely diagonal.
-The choice of units is hbar=m=1.
+The choice of units is hbar=1 and, by default m=1, although the latter value can be modified using the parameter one_over_mass.
+
+Note that it is possible to add an additional degree of freedom on each site, typically a spin. The local Hilbert space on each site must be identical. At the moment, it has been tested only in dimension 1 with a spin-orbit interaction.
