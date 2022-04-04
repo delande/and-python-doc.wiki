@@ -1,1 +1,26 @@
-> toto
+In this section, I discuss physics, leaving numerical methods and implementation
+details for other sections.
+
+# What is it?
+The and-python is a project written mainly in Python for numerical simulations
+of disordered quantum systems, oriented towards transport properties
+such as Anderson localization.
+It provides different methods for solving the Schroedinger equation - either
+time-independent or time-dependent - or the time-dependent Gross-Pitaevskii
+equation. This allows to compute the Green function, and to deduce
+from it different quantities such as eigenergies/eigenstates, density of states,
+spectral function, total transmission across a sample, 
+giving access to the localization length for the non-interacting (Schroedinger) 
+system. It is aimed at computing quantities averaged over disorder realizations,
+although it can also provide the statistical distributions of some quantities.
+The present version works in arbitrary dimension.
+
+# How does it work?
+The Schroedinger or Gross-Pitaevskii is discretized on a regular grid in
+configuration space. The kinetic energy (Laplace operator) is discretized 
+with a 3-point (in 1D) approximation, altough higher degree approximations 
+could be easily added.  
+The resulting discretized Hamiltonian is a sparse matrix (tridiagonal in 1D),
+which can be efficiently manipulated.
+For the Gross-Pitaevskii, the additional nonlinear term is purely diagonal.
+The choice of units is hbar=m=1.
