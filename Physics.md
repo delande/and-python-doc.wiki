@@ -15,6 +15,8 @@ system. It is aimed at computing quantities averaged over disorder realizations,
 although it can also provide the statistical distributions of some quantities.
 The present version should work in arbitrary dimension, although it has been tested only in dimensions 1, 2 and 3.
 
+**IMPORTANT**: This project is for a one-body wave equation. It may be used for many-body physics in the mean-field approximation (Gross-Pitaevskii equation) but **NOT** for general many-body dynamics.
+ 
 # How does it work?
 The Schroedinger or Gross-Pitaevskii is discretized on a regular grid in
 configuration space. The kinetic energy (Laplace operator) is discretized 
