@@ -2,9 +2,9 @@ The spectral function for the normalized state \psi is defined as (sometimes mod
 
 ![f1]
 
-[f1]: http://chart.apis.google.com/chart?cht=tx&chl=A_\psi(E)=\langle\psi|\delta(H-E)|\psi\rangle
+[f1]: http://chart.apis.google.com/chart?cht=tx&chl=A_\psi(E)=\langle\psi|\overline{\delta(H-E)}|\psi\rangle
 
-where H is the Hamiltonian. By construction, it is normalized to unity:
+where H is the Hamiltonian and the overline denotes averaging over disorder configurations. By construction, it is normalized to unity:
 
 ![f2]
 
@@ -14,7 +14,7 @@ and its average value is:
 
 ![f3]
 
-[f3]: http://chart.apis.google.com/chart?cht=tx&chl=\int{A_\psi(E)EdE}=\langle\psi|H|\psi\rangle
+[f3]: http://chart.apis.google.com/chart?cht=tx&chl=\int{A_\psi(E)EdE}=\langle\psi|\overline{H}|\psi\rangle
 
 ### Schroedinger equation
 
@@ -25,8 +25,7 @@ function C(t)=<\psi(0)|\psi(t)>, with \psi(0)=\psi:
 
 [f4]: http://chart.apis.google.com/chart?cht=tx&chl=A_psi(E)=\frac{1}{\pi}\Re\int_0^{\infty}{\overline{\langle\psi|\mathrm{e}^{-iHt}|\psi\rangle}\mathrm{e}^{iEt}dt}
 
-
- \psi(t) is computed using the [Temporal propagation](Temporal_propagation) method.
+\psi(t) is computed using the [Temporal propagation](Temporal_propagation) method.
 For the standard
 spectral function, \psi(0) is a plane wave, but the program allows any initial
 state. 
