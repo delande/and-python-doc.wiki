@@ -23,7 +23,8 @@ function C(t)=<\psi(0)|\psi(t)>, with \psi(0)=\psi:
 
 ![f4]
 
-[f4]: http://chart.apis.google.com/chart?cht=tx&chl=toto
+[f4]: http://chart.apis.google.com/chart?cht=tx&chl=A_psi(E)=\frac{1}{\pi}\Re\int_0^{\infty}{\overline{\langle\psi|\mathrm{e}^{-iHt}|\psi \rangle}\mathrm{e}^{iEt}dt}
+
 
  \psi(t) is computed using the [Temporal propagation](Temporal_propagation) method.
 For the standard
