@@ -1,6 +1,10 @@
 The spectral function for the normalized state \psi is defined as (sometimes module a factor 2*pi):
 $$A_\psi$$
 
+![f1] 
+
+[f1]: http://chart.apis.google.com/chart?cht=tx&chl=m=\frac{m_0}{\sqrt{1-{\frac{v^2}{c^2}}}}
+
 `A_\psi(E)=<\psi|\delta(H-E)|\psi>`
 
 where H is the Hamiltonian. By construction, it is normalized to unity:
