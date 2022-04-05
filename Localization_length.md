@@ -22,4 +22,4 @@ This is only for non-interacting systems.
 It works for 1d spin systems.
 
 
-** WARNING: Currently does not work for multidimensional systems **
+**WARNING: Currently does not work for multidimensional systems**
