@@ -1,7 +1,7 @@
 In this section, I discuss physics, leaving numerical methods and implementation
 details for other sections.
 
-# What is it?
+### What is it?
 The and-python is a project written mainly in Python for numerical simulations
 of disordered quantum systems, oriented towards transport properties
 such as Anderson localization.
@@ -17,7 +17,7 @@ The present version should work in arbitrary dimension, although it has been tes
 
 **IMPORTANT**: This project is for a one-body wave equation. It may be used for many-body physics in the mean-field approximation (Gross-Pitaevskii equation) but **NOT** for general many-body dynamics.
  
-# How does it work?
+### How does it work?
 The Schroedinger or Gross-Pitaevskii is discretized on a regular grid in
 configuration space. The kinetic energy (Laplace operator) is discretized 
 with a 3-point (in 1D) approximation, altough higher degree approximations 
@@ -28,6 +28,8 @@ For the Gross-Pitaevskii, the additional nonlinear term is purely diagonal.
 The choice of units is hbar=1 and, by default m=1, although the latter value can be modified using the parameter one_over_mass.
 
 Note that it is possible to add an additional degree of freedom on each site, typically a spin. The local Hilbert space on each site must be identical. At the moment, it has been tested only in dimension 1 with a spin-orbit interaction.
+
+### Possible calculations
 
 [Exact diagonalization](Exact_diagonalization)
 
