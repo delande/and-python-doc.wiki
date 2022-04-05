@@ -8,7 +8,7 @@ where H is the Hamiltonian. By construction, it is normalized to unity:
 
 ![f2]
 
-[f2]: http://chart.apis.google.com/chart?cht=tx&chl=\int{A_\psi(E)\ dE}=1
+[f2]: http://chart.apis.google.com/chart?cht=tx&chl=\int{A_\psi(E)\\ dE}=1
 
 and its average value is:
 
