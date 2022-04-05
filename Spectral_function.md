@@ -1,5 +1,5 @@
 The spectral function for the normalized state \psi is defined as (sometimes module a factor 2*pi):
-$A_\psi$
+$$A_\psi$$
 
 `A_\psi(E)=<\psi|\delta(H-E)|\psi>`
 
