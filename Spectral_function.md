@@ -1,4 +1,4 @@
-The spectral function for the normalized state \psi is defined as (sometimes module a factor 2*pi):
+The spectral function for the normalized state \psi is defined as (sometimes modulo a factor 2*pi):
 
 ![f1]
 
@@ -21,7 +21,8 @@ and its average value is:
 ### Schroedinger equation
 
 The spectral function can be computed by Fourier transform of the autocorrelation
-function C(t)=<\psi(0)|\psi(t)>, with \psi(0)=\psi. For the standard
+function C(t)=<\psi(0)|\psi(t)>, with \psi(0)=\psi. \psi(t) is computed using the [Temporal propagation](Temporal_propagation) method.
+For the standard
 spectral function, \psi(0) is a plane wave, but the program allows any initial
 state. 
 
