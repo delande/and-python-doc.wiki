@@ -31,12 +31,10 @@ Note that it is possible to add an additional degree of freedom on each site, ty
 
 [Exact diagonalization](Exact_diagonalization)
 
-[Localization length](Localization length)
+[Localization length](Localization_length)
 
-[Temoporal propagation](Temporal propagation)
+[Temoporal propagation](Temporal_propagation)
 
-[Spectral function](Spectral function)
+[Spectral function](Spectral_function)
 
-[Density of states](Density of states)
-
-[toto](toto)
+[Density of states](Density_of_states)
