@@ -38,12 +38,11 @@ The code is hosted on Github, on the repository _and-python_ owned by _delande_.
 Note that the private key should be readable only by you (hence no `-rw-r--r--` right, only `-rw-------`).
 
 You should also add in your _.ssh/config_ file the following lines:
-
- `Host github-and-python github.com`
-
- `  Hostname github.com`
-
- `  IdentityFile /users/lkb/toto/.ssh/id_rsa_github`
-  
+<pre>
+Host github-and-python github.com
+  Hostname github.com
+  IdentityFile /users/jussieu/toto/.ssh/id_rsa_github
+</pre>
+for user _toto_ at LKB Jussieu (customize for your own homedir).  
 
  
