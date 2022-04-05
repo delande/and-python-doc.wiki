@@ -37,6 +37,6 @@ Note that it is possible to add an additional degree of freedom on each site, ty
 
 [Spectral function](Spectral function)
 
-[Density of states](Density of state)
+[Density of states](Density of states)
 
 [toto](toto)
