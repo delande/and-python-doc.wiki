@@ -2,19 +2,19 @@ The spectral function for the normalized state \psi is defined as (sometimes mod
 
 ![f1]
 
-[f1]: http://chart.apis.google.com/chart?cht=tx&chl=A_\psi(E)=<\psi|\delta(H-E)|\psi> 
+[f1]: http://chart.apis.google.com/chart?cht=tx&chl=A_\psi(E)=\langle\psi|\delta(H-E)|\psi\rangle
 
 where H is the Hamiltonian. By construction, it is normalized to unity:
 
 ![f2]
 
-[f2]: http://chart.apis.google.com/chart?cht=tx&chl=\int{A_\psi(E)\\ dE}=1
+[f2]: http://chart.apis.google.com/chart?cht=tx&chl=\int{A_\psi(E)dE}=1
 
 and its average value is:
 
 ![f3]
 
-[f3]: http://chart.apis.google.com/chart?cht=tx&chl=\int{A_\psi(E) E dE} = \langle \psi|H|\psi\rangle
+[f3]: http://chart.apis.google.com/chart?cht=tx&chl=\int{A_\psi(E)EdE}=\langle\psi|H|\psi\rangle
 
 \int{A_\psi(E) E dE} = <\psi|H|\psi>
 
