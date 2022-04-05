@@ -4,16 +4,19 @@ The spectral function for the normalized state \psi is defined as (sometimes mod
 
 [f1]: http://chart.apis.google.com/chart?cht=tx&chl=A_\psi(E)=<\psi|\delta(H-E)|\psi> 
 
-
-`A_\psi(E)=<\psi|\delta(H-E)|\psi>`
-
 where H is the Hamiltonian. By construction, it is normalized to unity:
 
-`\int{A_\psi(E) dE} = 1`
+![f2]
+
+[f2]: http://chart.apis.google.com/chart?cht=tx&chl=\int{A_\psi(E) dE} = 1
 
 and its average value is:
 
-`\int{A_\psi(E) E dE} = <\psi|H|\psi>`
+![f3]
+
+[f3]: http://chart.apis.google.com/chart?cht=tx&chl=\int{A_\psi(E) E dE} = \langle \psi|H|\psi\rangle
+
+\int{A_\psi(E) E dE} = <\psi|H|\psi>
 
 ### Schroedinger equation
 
