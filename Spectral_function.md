@@ -16,12 +16,15 @@ and its average value is:
 
 [f3]: http://chart.apis.google.com/chart?cht=tx&chl=\int{A_\psi(E)EdE}=\langle\psi|H|\psi\rangle
 
-\int{A_\psi(E) E dE} = <\psi|H|\psi>
-
 ### Schroedinger equation
 
 The spectral function can be computed by Fourier transform of the autocorrelation
-function C(t)=<\psi(0)|\psi(t)>, with \psi(0)=\psi. \psi(t) is computed using the [Temporal propagation](Temporal_propagation) method.
+function C(t)=<\psi(0)|\psi(t)>, with \psi(0)=\psi:
+
+![f4]
+[f4]: http://chart.apis.google.com/chart?cht=tx&chl=toto
+
+ \psi(t) is computed using the [Temporal propagation](Temporal_propagation) method.
 For the standard
 spectral function, \psi(0) is a plane wave, but the program allows any initial
 state. 
