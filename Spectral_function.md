@@ -22,6 +22,7 @@ The spectral function can be computed by Fourier transform of the autocorrelatio
 function C(t)=<\psi(0)|\psi(t)>, with \psi(0)=\psi:
 
 ![f4]
+
 [f4]: http://chart.apis.google.com/chart?cht=tx&chl=toto
 
  \psi(t) is computed using the [Temporal propagation](Temporal_propagation) method.
