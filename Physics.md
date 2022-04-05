@@ -30,5 +30,9 @@ The choice of units is hbar=1 and, by default m=1, although the latter value can
 Note that it is possible to add an additional degree of freedom on each site, typically a spin. The local Hilbert space on each site must be identical. At the moment, it has been tested only in dimension 1 with a spin-orbit interaction.
 
 # How to get it on your computer?
-The code is hosted on Github, on the repository _and-python_ owned by _delande_. 'toto'
+The code is hosted on Github, on the repository _and-python_ owned by _delande_. It is a private repository, which can be used only by selected users. If you want to have access, please send an email to Dominique.Delande@lkb.upmc.fr. If your access is granted, you will receive a pair of private and public SSH keys, which you have to put in the _.ssh_ sub-directory in your home-directory (this is for Linux, should work also for MacOS, no support at all for M$WindowS).
+ `-rw-------  id_rsa_github`
+ `-rw-r--r--  id_rsa_github.pub`
+
+
  
