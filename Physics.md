@@ -41,13 +41,12 @@ You should also add in your _.ssh/config_ file the following lines:
 <pre>
 Host github-and-python github.com
   Hostname github.com
-  IdentityFile /users/jussieu/toto/.ssh/id_rsa_github
-</pre>
-for user _toto_ at LKB Jussieu (customize for your own homedir).  
+  IdentityFile ~/.ssh/id_rsa_github
+</pre>  
 
 In order to clone (=copy) the current version of _and-python_ on your computer, go to the proper directory where you want to install and type:
 
-`git clone git@github-and-python:delande/and-python.git'
+`git clone git@github-and-python:delande/and-python.git`
 
 you should have the copy in the _and-python_ directory.
 
