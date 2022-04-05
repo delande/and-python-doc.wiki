@@ -28,7 +28,7 @@ For the Gross-Pitaevskii, the additional nonlinear term is purely diagonal.
 The choice of units is hbar=1 and, by default m=1, although the latter value can be modified using the parameter one_over_mass.
 
 Note that it is possible to add an additional degree of freedom on each site, typically a spin. The local Hilbert space on each site must be identical. At the moment, it has been tested only in dimension 1 with a spin-orbit interaction.
-[Exact diagonalization](Exact diagonalization)
+[Exact_diagonalization](Exact_diagonalization)
 
 [Localization length](Localization length)
 
