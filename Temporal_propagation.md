@@ -53,7 +53,7 @@ approximation only if g is sufficiently small. Hence, the larger g, the smaller 
 time step dt to be taken. This may be a drawback because the number N of terms in 
 the Chebyshev expansion may become small, implying a loss of efficiency.
 The program records the maximum value of g|\psi|^2dt reached during the whole
-propagation (the so-called "maximum nonlinear phase"), and prints it. 
+propagation (the so-called _maximum nonlinear phase_), and prints it. 
 A rule of thumb for systems where the disorder is stronger than interaction
 is that it should be smaller than 0.1. Sometimes, 
 it has been observed that smaller values, say 0.02-0.05, are needed for
