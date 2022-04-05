@@ -57,7 +57,7 @@ If later, you want to update your local copy, use:
 
 You may also use graphical interfaces such as _gitk_.
 
-You are ''STRONGLY ADVISED'' not to modify any file of the local copy, as it will produce merge problems the next time you pull the repository. If you want to customize some file, make a copy elsewhere and modify it there. Users do not have the right to push changes to the Github repository. If you make some clever modification, send it to Dominique.Delande@lkb.upmc.fr who may (or may not) push it to the Github repository. 
+You are **STRONGLY ADVISED** not to modify any file of the local copy, as it will produce merge problems the next time you pull the repository. If you want to customize some file, make a copy elsewhere and modify it there. Users do not have the right to push changes to the Github repository. If you make some clever modification, send it to Dominique.Delande@lkb.upmc.fr who may (or may not) push it to the Github repository. 
 
 There may also be in a near future some very selected users with read/write rights.
  
