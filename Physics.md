@@ -29,4 +29,12 @@ The choice of units is hbar=1 and, by default m=1, although the latter value can
 
 Note that it is possible to add an additional degree of freedom on each site, typically a spin. The local Hilbert space on each site must be identical. At the moment, it has been tested only in dimension 1 with a spin-orbit interaction.
 
- 
+[Exact diagonalization](Exact diagonalization)
+
+[Localization length](Localization length)
+
+[Temoporal propagation](Temporal propagation)
+
+[Spectral function](Spectral function)
+
+[Density of states](Density of state)
