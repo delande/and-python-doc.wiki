@@ -1,6 +1,6 @@
 In these pages, I discuss the details of the implementation.
 
-The software is almost entirely written in Python, using mostly the standard
+The software is almost entirely written in Python 3 (Python 2 is **NOT** supported and will never be, even if you give much money), using mostly the standard
 modules numpy and scipy. However, few pieces have also pure C implementations,
 for the inner heavy computational routines. These may speed up the calculation
 by roughly one order of magnitude. Note that there is always a 
@@ -32,6 +32,13 @@ the program uses numpy.random, which has roughly the same speed.
 If the mkl_fft module is present, most FFTs (the ones which use a lot of CPU time) 
 are performed using the MKL FFT routines. If not present, the program uses numpy.fft,
 which is a bit slower.
+
+***
+All the _and-python_ software is available from one internal module named anderson, so that any program using the software should have the line:
+
+`import anderson`
+
+at the beginning. This imports everything useful, it should be sufficient for all applications.
 
 
 Back to [Home](Home)
