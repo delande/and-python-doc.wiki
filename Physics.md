@@ -22,13 +22,13 @@ The present version should work in arbitrary dimension, although it has been tes
 ### How does it work?
 The starting point is the time-dependent Schroedinger equation for a massive particle in a disordered potential:
 
-<img src="https://render.githubusercontent.com/render/math?math=\Large{i\frac{d|\psi(t)\rangle}{dt}=H|\psi(t)\rangle}">
+<img src="https://render.githubusercontent.com/render/math?math=i\frac{d|\psi(t)\rangle}{dt}=H|\psi(t)\rangle">
 
 where the Hamiltonian is given by:
 
 <img src="https://render.githubusercontent.com/render/math?math=\Large{H={\frac{\bf{p}^2}{2m}}%2BV(\bf{r})}">
 
-where V(**r**) is the disordered potential.
+where _V_(**r**) is the disordered potential.
 
 The Schroedinger or Gross-Pitaevskii is discretized on a regular grid in
 configuration space. The kinetic energy (Laplace operator) is discretized 
