@@ -10,3 +10,4 @@ If we assume that the disorder is statistically invariant by tranlation, the ave
 
 <img src="https://render.githubusercontent.com/render/math?math=\Large{\nu(E)=<\bf{r}|\overline{\delta(H-E)}|\bf{r}>=A_\bf{r}(E)}">
 
+The density of states is thus nothing but the spectral function for an initial state being a delta-function at any point in space. 
