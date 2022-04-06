@@ -36,10 +36,13 @@ In configuration space, the Schroedinger equation writes:
 
 It is this equation (or its time-independent counterpart) which is solved by the _and-python_ software.
 
-The Gross-Pitaevskii equation is supposed to be a good approximation for quantum many-body dynamics of bosons, in the mena-field approximation where the system is described by a single state \psi(t). It is a nonlinear equation, written here in configuarion space:
+The Gross-Pitaevskii equation is supposed to be a good approximation for quantum many-body dynamics of bosons, in the mean-field approximation where the system is described by a single state \psi(t). It is a nonlinear equation, written here in configuarion space:
 
-<img src="https://render.githubusercontent.com/render/math?math=\Large{i\frac{\partial\psi(\bf{r},t)}{\partial\%20t}=-\frac{\nabla^2\psi(\bf{r},t)}{2m}%2BV(\bf{r})\psi(\bf{r},t)%2Bg|\psi(\br{r},t)|^2\psi(\bf{r},t)}">
+<img src="https://render.githubusercontent.com/render/math?math=\Large{i\frac{\partial\psi(\bf{r},t)}{\partial\%20t}=-\frac{\nabla^2\psi(\bf{r},t)}{2m}%2BV(\bf{r})\psi(\bf{r},t)%2Bg|\psi(\bf{r},t)|^2\psi(\bf{r},t)}">
 
+where _g_ is the interaction strength between bosons. _and-python_ can also solve this Gross-Pitaevskii, but it is limited to the regime of small _g_: it becomes very inefficient for large _g_.
+
+***
 
 The Schroedinger or Gross-Pitaevskii is discretized on a regular grid in
 configuration space. The kinetic energy (Laplace operator) is discretized 
