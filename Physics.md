@@ -44,7 +44,7 @@ where _g_ is the interaction strength between bosons. _and-python_ can also solv
 
 ***
 
-The Schroedinger or Gross-Pitaevskii is discretized on a regular grid in
+The Schroedinger or Gross-Pitaevskii is discretized on a rectangular grid in
 configuration space. The kinetic energy (Laplace operator) is discretized 
 with a 3-point (in 1D) approximation, altough higher degree approximations 
 could be easily added.  
@@ -53,7 +53,7 @@ which can be efficiently manipulated.
 For the Gross-Pitaevskii, the additional nonlinear term is purely diagonal.
 The choice of units is hbar=1 and, by default m=1, although the latter value can be modified using the parameter one_over_mass.
 
-Note that it is possible to add an additional degree of freedom on each site, typically a spin. The local Hilbert space on each site must be identical. At the moment, it has been tested only in dimension 1 with a spin-orbit interaction.
+Note that it is possible to add an additional degree of freedom on each site, typically a spin, and various couplings betweeb configuration and spin spaces. The local Hilbert space on each site must be identical. At the moment, it has been tested only in dimension 1 with a spin-orbit interaction.
 
 ### Possible calculations
 
