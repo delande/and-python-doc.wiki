@@ -2,5 +2,11 @@ The density of states (per unit volume) is related to the spectral function. Ind
 
 <img src="https://render.githubusercontent.com/render/math?math=\Large{\nu(E)=\int{\frac{d^d\bf{k}}{(2\pi)^d}\%20<\bf{k}|\overline{\delta(H-E)}|\bf{k}>}}">
 
-This is nothing but the trace of delta(H-E), which can be also written in configuration space:
+This is nothing but the trace of delta(H-E), which can be also written in configuration space (L^d is the volume of the system, not necessarily a cube...):
+
 <img src="https://render.githubusercontent.com/render/math?math=\Large{\nu(E)=\int{\frac{d^d\bf{r}}{L^d}\%20<\bf{r}|\overline{\delta(H-E)}|\bf{r}>}}">
+
+If we assume that the disorder is statistically invariant by tranlation, the average is the same at any position **r** so that it reduces to:
+
+<img src="https://render.githubusercontent.com/render/math?math=\Large{\nu(E)=<\bf{r}|\overline{\delta(H-E)}|\bf{r}>=A_\bf{r}(E)}">
+
