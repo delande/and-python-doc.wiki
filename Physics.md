@@ -1,6 +1,8 @@
 In this section, I discuss physics, leaving numerical methods and implementation
 details for other sections.
 
+<img src="https://render.githubusercontent.com/render/math?math=e^{i \pi} = -1">
+
 ### What is it?
 The and-python is a project written mainly in Python for numerical simulations
 of disordered quantum systems, oriented towards transport properties
