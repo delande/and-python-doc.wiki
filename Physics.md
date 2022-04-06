@@ -28,7 +28,7 @@ where the Hamiltonian is given by:
 
 ![f2]
 
-[f2]: http://chart.apis.google.com/chart?cht=tx&chl=H=\frac{\mathbf{p}^2}{2m}=V(\mathbf{r})
+[f2]: http://chart.apis.google.com/chart?cht=tx&chl=H=\frac{\mathbf{p}^2}{2m} + V(\mathbf{r})
 
 The Schroedinger or Gross-Pitaevskii is discretized on a regular grid in
 configuration space. The kinetic energy (Laplace operator) is discretized 
