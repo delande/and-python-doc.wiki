@@ -38,11 +38,13 @@ It shows which script with which parameter file was on which machine and when.
 The other information is for checking that everything went well.
 
 ## Parallel run
-Most computed quantities (e.g. density of states, g1 function, momementum space distribution...) have to be averaged over many independent disorder realizations (64 in the example above). The calculations for different disorder realizations are gathered at the end of the run, to produce average values (and optionally, standard deviations), but the core of the calculations are essentially independent. They can thus be ran in parallel. This is possible using [MPI](https://en.wikipedia.org/wiki/Message_Passing_Interface). The details are discussed in . For the not-expert user, it is ran with the command:
+Most computed quantities (e.g. density of states, g1 function, momementum space distribution...) have to be averaged over many independent disorder realizations (64 in the example above). The calculations for different disorder realizations are gathered at the end of the run, to produce average values (and optionally, standard deviations), but the core of the calculations are essentially independent. They can thus be ran in parallel. This is possible using [Message Passing Interface (MPI)](https://en.wikipedia.org/wiki/Message_Passing_Interface). The details are discussed in the [MPI](MPI) page. For the not-expert user, it is ran with the command (provided a MPI implementation is available the computer):
 
 `mpiexec -n NN python name_of_script name_of_parameter_file`
 
 where NN is the number of jobs ran in parallel. Typically, it should be less than or equal to the number of cores of the machine.
+
+Provided the number of disorder realizations is an integer multiple of NN, the results should be the same for the MPI and non-MPI calculations
 
 # Some useful(?) scripts
 The following list of scripts are just examples of what can be ran, mostly following the list of physical quantities of interest in [Physics](Physics). Note that much more examples should be given, exploring the various capacities of the project. This is left for a near future.
