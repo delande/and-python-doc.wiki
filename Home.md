@@ -37,4 +37,4 @@ You are **STRONGLY ADVISED** not to modify any file of the local copy, as it wil
 
 There may also be in a near future some very selected users with read/write rights.
  
-[How_to_run_a_numerical_simulation?](Run_a_simulation)
+In order to use the software to produce something useful, you should hae a look at the following page: [How to run a numerical simulation?](Run_a_simulation)
