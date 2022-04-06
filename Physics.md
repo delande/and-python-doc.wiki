@@ -22,7 +22,7 @@ The present version should work in arbitrary dimension, although it has been tes
 ### How does it work?
 The starting point is the time-dependent Schroedinger equation for a massive particle in a disordered potential:
 
-<img src="https://render.githubusercontent.com/render/math?math=i\frac{d|\psi(t)\rangle}{dt}=H|\psi(t)\rangle">
+<img src="https://render.githubusercontent.com/render/math?math=i\frac{d|\psi(t)>}{dt}=H|\psi(t)>">
 
 where the Hamiltonian is given by:
 
