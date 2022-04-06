@@ -35,7 +35,9 @@ where the Hamiltonian is given by:
 [f2]: http://chart.apis.google.com/chart?cht=tx&chl=H={\frac{\bf{p}^2}{2m}}+V(\bf{r})
 
 
-<img src="https://render.githubusercontent.com/render/math?math=toto">
+<img src="https://render.githubusercontent.com/render/math?math=H={\frac{\bf{p}^2}{2m}}+V(\bf{r})">
+
+
 
 
 <img src="https://render.githubusercontent.com/render/math?math=e^{i \pi} = -1">
