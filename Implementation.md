@@ -40,5 +40,6 @@ All the _and-python_ software is available from one internal module named anders
 
 at the beginning. This imports everything useful, it should be sufficient for all applications.
 
+The internal structure is described in the [Anderson module](Anderson_module) page.
 
 Back to [Home](Home)
