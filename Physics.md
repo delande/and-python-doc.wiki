@@ -32,7 +32,7 @@ where _V_(**r**) is the disordered potential.
 
 In configuration space, the Schroedinger equation writes:
 
-<img src="https://render.githubusercontent.com/render/math?math=\Large{i\frac{\partial\psi(\bf{}r,t)}{\partial\%20t}={\frac{\bf{p}^2}{2m}}%2BV(\bf{r})}">
+<img src="https://render.githubusercontent.com/render/math?math=\Large{i\frac{\partial\psi(\bf{}r,t)}{\partial\%20t}=-\frac{\nabla^2}{2m}\psi(\bf{r},t)}%2BV(\bf{r})\psi(\bf{r},t)}">
 
 The Schroedinger or Gross-Pitaevskii is discretized on a regular grid in
 configuration space. The kinetic energy (Laplace operator) is discretized 
