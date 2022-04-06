@@ -44,7 +44,7 @@ Most computed quantities (e.g. density of states, g1 function, momementum space 
 
 where NN is the number of jobs ran in parallel. Typically, it should be less than or equal to the number of cores of the machine.
 
-Provided the number of disorder realizations is an integer multiple of NN, the results should be the same for the MPI and non-MPI calculations
+Provided the number of disorder realizations is an integer multiple of NN, the results should be the same for the MPI and non-MPI calculations. The speed-up is at maximum a factor NN, but often significantly less, because the processes fight for access to the main memory. On a 8 core machines, I typically run with NN=4 and a speed-up of the order of 3.
 
 # Some useful(?) scripts
 The following list of scripts are just examples of what can be ran, mostly following the list of physical quantities of interest in [Physics](Physics). Note that much more examples should be given, exploring the various capacities of the project. This is left for a near future.
