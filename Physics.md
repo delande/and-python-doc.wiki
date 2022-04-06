@@ -18,15 +18,17 @@ The present version should work in arbitrary dimension, although it has been tes
 **IMPORTANT**: This project is for a one-body wave equation. It may be used for many-body physics in the mean-field approximation (Gross-Pitaevskii equation) but **NOT** for general many-body dynamics.
  
 ### How does it work?
-The starting point is the Schroedinger equation for a massive particle in a disordered potential:
+The starting point is the time-dependent Schroedinger equation for a massive particle in a disordered potential:
 
 ![f1]
 
-[f1]: http://chart.apis.google.com/chart?cht=tx&chl=-i\frac{d|\psi(t)\rangle}{dt}=H|\psi(t)\rangle
+[f1]: http://chart.apis.google.com/chart?cht=tx&chl=i\frac{d|\psi(t)\rangle}{dt}=H|\psi(t)\rangle
+
+where the Hamiltonian is given by:
 
 ![f2]
 
-[f2]: http://chart.apis.google.com/chart?cht=tx&chl=H=\frac{\mathbf{p}^2}{2m}+V(\mathbf{r})
+[f2]: http://chart.apis.google.com/chart?cht=tx&chl=H=\frac{\mathbf{p}^2}{2m}++V(\mathbf{r})
 
 The Schroedinger or Gross-Pitaevskii is discretized on a regular grid in
 configuration space. The kinetic energy (Laplace operator) is discretized 
