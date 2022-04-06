@@ -30,6 +30,8 @@ where the Hamiltonian is given by:
 
 [f2]: http://chart.apis.google.com/chart?cht=tx&chl=H={\frac{\bf{p}^2}{2m}}+V(\bf{r})
 
+<img src="https://render.githubusercontent.com/render/math?math=e^{i \pi} = -1">
+
 The Schroedinger or Gross-Pitaevskii is discretized on a regular grid in
 configuration space. The kinetic energy (Laplace operator) is discretized 
 with a 3-point (in 1D) approximation, altough higher degree approximations 
