@@ -22,7 +22,7 @@ The starting point is the time-dependent Schroedinger equation for a massive par
 
 ![f1]
 
-[f1]: http://chart.apis.google.com/chart?cht=tx&chl='i\frac{d|\psi(t)\rangle}{dt}=H|\psi(t)\rangle'
+[f1]: http://chart.apis.google.com/chart?cht=tx&chl=i\frac{d|\psi(t)\rangle}{dt}%20=H|\psi(t)\rangle
 
 ![formula](https://render.githubusercontent.com/render/math?math=i\frac{d|\psi(t)\rangle}{dt}=H|\psi(t)\rangle)
 
