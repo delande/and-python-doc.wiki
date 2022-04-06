@@ -31,6 +31,12 @@ Number of ops        = 1.4969e+10
 Total_CPU time       = 2.261
 </pre>
 
+It shows which script with which parameter file was on which machine and when. 
+
+The other information is for checking that everything went well.
+
+## Parallel run
+
 
 # Some useful(?) scripts
 The following list of scripts are just examples of what can be ran, mostly following the list of physical quantities of interest in [Physics](Physics). Note that much more examples should be given, exploring the various capacities of the project. This is left for a near future.
