@@ -30,6 +30,10 @@ where the Hamiltonian is given by:
 
 where _V_(**r**) is the disordered potential.
 
+In configuration space, the Schroedinger equation writes:
+
+<img src="https://render.githubusercontent.com/render/math?math=\Large{i\frac{\partial\psi(\bf{}r,t)}{\partial\%20t}={\frac{\bf{p}^2}{2m}}%2BV(\bf{r})}">
+
 The Schroedinger or Gross-Pitaevskii is discretized on a regular grid in
 configuration space. The kinetic energy (Laplace operator) is discretized 
 with a 3-point (in 1D) approximation, altough higher degree approximations 
