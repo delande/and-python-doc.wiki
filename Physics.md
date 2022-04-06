@@ -61,7 +61,7 @@ Note that it is possible to add an additional degree of freedom on each site, ty
 
 [Localization length](Localization_length)
 
-[Temoporal propagation](Temporal_propagation)
+[Temporal propagation](Temporal_propagation)
 
 [Spectral function](Spectral_function)
 
