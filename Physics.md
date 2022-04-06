@@ -34,6 +34,13 @@ In configuration space, the Schroedinger equation writes:
 
 <img src="https://render.githubusercontent.com/render/math?math=\Large{i\frac{\partial\psi(\bf{r},t)}{\partial\%20t}=-\frac{\nabla^2\psi(\bf{r},t)}{2m}%2BV(\bf{r})\psi(\bf{r},t)}">
 
+It is this equation (or its time-independent counterpart) which is solved by the _and-python_ software.
+
+The Gross-Pitaevskii equation is supposed to be a good approximation for quantum many-body dynamics of bosons, in the mena-field approximation where the system is described by a single state \psi(t). It is a nonlinear equation, written here in configuarion space:
+
+<img src="https://render.githubusercontent.com/render/math?math=\Large{i\frac{\partial\psi(\bf{r},t)}{\partial\%20t}=-\frac{\nabla^2\psi(\bf{r},t)}{2m}%2BV(\bf{r})\psi(\bf{r},t)%2Bg|\psi(\br{r},t)|^2\psi(\bf{r},t)}">
+
+
 The Schroedinger or Gross-Pitaevskii is discretized on a regular grid in
 configuration space. The kinetic energy (Laplace operator) is discretized 
 with a 3-point (in 1D) approximation, altough higher degree approximations 
