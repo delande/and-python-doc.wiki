@@ -25,7 +25,7 @@ function:
 
 and:
 
-<img src="https://render.githubusercontent.com/render/math?math=\Large{A_\psi(E)=\frac{1}{\pi}\Re\int_0^{\infty}{\overline{<\psi|\mathrm{e}^{-iHt}|\psi>}\mathrm{e}^{iEt}dt}}">
+<img src="https://render.githubusercontent.com/render/math?math=\Large{A_\psi(E)=\frac{1}{\pi}\Re\int_0^{\infty}{\overline{C(t)}\mathrm{e}^{iEt}dt}}=\frac{1}{\pi}\Re\int_0^{\infty}{\overline{<\psi|\mathrm{e}^{-iHt}|\psi>}\mathrm{e}^{iEt}dt}}">
 
 ![f4]
 
