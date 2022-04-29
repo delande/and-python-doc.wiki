@@ -66,6 +66,8 @@ For \alpha=1, the nonlinear evolution is the one of the Gross-Pitaevksii equatio
 
 These definitions have a drwaback. While the spectral function is properly normalized, the average energy:
 
+<img src="https://render.githubusercontent.com/render/math?math=\Large{<E> = \int{A_\psi(E)\ E\ dE}}">
+
 is not preserved during the temporal evolution.
 
 Another solution is to choose \alpha=1/2, which ensures energy conservation..
