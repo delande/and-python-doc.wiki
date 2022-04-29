@@ -65,7 +65,7 @@ random: a state with complex Gaussian random amplitude on eahc site. Should be u
 gaussian_randomized: a spatially Gaussian enveloppe, but with complex Gaussian random amplitude on each site. Work in progress.
 multi_point: for debugging only. A state localized on a sub-grid. Do not use, unless you know exactly what you are doing.
 </pre>
-* _k0_over_2_pi_1, _k0_over_2_pi_2_...: float, mandatory for _plane_wave_, _gaussian_wave_packet_ and _chirped_wave_packet_. This is the wavevector (divided by 2*pi) along each axis. It should be compatible with periodic boundary conditions, that is _k0_over_2_pi_*_size_ 
+* _k0_over_2_pi_1_, _k0_over_2_pi_2_...: float, mandatory for _plane_wave_, _gaussian_wave_packet_ and _chirped_wave_packet_. This is the wavevector (divided by 2*pi) along each axis. It should be compatible with periodic boundary conditions, that is _k0_over_2_pi_*_size_ 
 should be an integer along each axis. It is rounded (i.e. modified) so that this condition is met. 
 * _sigma_0_1_, _sigma_0_2_...: float, mandatory for _gaussian_wave_packet_, _chirped_wave_packet_ and _gaussian_randomized_. This is the size of the wavepacket along each direction, so that the modulus (not squared) of the wavefunction is proportional to exp(-0.5*x^2/sigma_0^2) along each axis. 
 * _chirp_1, chirp_2_...: float, optional (default: 0.0). This is the chirp factor along each axis, for _chirp_wave_wacket_. It corresponds to a Gaussian wave packet multiplied by exp(i*chirp*x^2) along each axis.
