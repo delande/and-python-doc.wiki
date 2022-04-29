@@ -23,7 +23,7 @@ function:
 
 <img src="https://render.githubusercontent.com/render/math?math=\Large{C(t) = <\psi(0)|\psi(t)>}">
 
-<img src="https://render.githubusercontent.com/render/math?math=\Large{A_\psi(E)=\frac{1}{\pi}\Re\int_0^{\infty}{\overline{\langle\psi|\mathrm{e}^{-iHt}|\psi\rangle}\mathrm{e}^{iEt}dt}">
+<img src="https://render.githubusercontent.com/render/math?math=\Large{A_\psi(E)=\frac{1}{\pi}\Re\int_0^{\infty}{\overline{\langle\psi|\mathrm{e}^{-iHt}|\psi\rangle}\mathrm{e}^{iEt}dt}}">
 
 ![f4]
 
