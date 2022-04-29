@@ -53,4 +53,4 @@ The following list of scripts are just examples of what can be ran, mostly follo
 * Compute the propagation of some initial state. The script is in the subdirectory _prop/compute_prop.py_. See [Compute temporal propagation](Compute_temporal_propagation) for details on the parameters.
 * Compute the spectral function or the density of states. The script is in the subidrectory _spectral_function/compute_spectral_function.py_. See [Compute spectral function and density of states](Compute_spectral_function_and_density_of_states) for details on the parameters.
 
-In any case, the pages [List of sections](List_of_sections) and [List of parameters](List_of_parameters) contain the documentation on how to set various parameters.
+In any case, the pages [Parameter file](Parameter_file), [List of sections](List_of_sections) and [List of parameters](List_of_parameters) contain the documentation on how to set various parameters.
