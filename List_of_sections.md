@@ -41,7 +41,7 @@ Optional section, but mandatory for spectral function and density of states. It 
 
 Optional section, but mandatory for exact diagonalization. It describes the method and parameters for exact diaognalization.
 
-* **[Lyapounov] **
+* **[Lyapounov]**
 
 Optional section, but mandatory for the calculation of localization length by the tranfer matrix method. 
 
