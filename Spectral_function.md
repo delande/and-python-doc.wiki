@@ -27,9 +27,11 @@ and:
 
 <img src="https://render.githubusercontent.com/render/math?math=\Large{A_\psi(E)=\frac{1}{\pi}\Re\int_0^{\infty}{\overline{C(t)}\mathrm{e}^{iEt}dt}=\frac{1}{\pi}\Re\int_0^{\infty}{\overline{<\psi(0)|\mathrm{e}^{-iHt}|\psi(0)>}\mathrm{e}^{iEt}dt}}">
 
-#![f4]
+<-
+![f4]
 
-#[f4]: http://chart.apis.google.com/chart?cht=tx&chl=A_\psi(E)=\frac{1}{\pi}\Re\int_0^{\infty}{\overline{\langle\psi|\mathrm{e}^{-iHt}|\psi\rangle}\mathrm{e}^{iEt}dt}
+[f4]: http://chart.apis.google.com/chart?cht=tx&chl=A_\psi(E)=\frac{1}{\pi}\Re\int_0^{\infty}{\overline{\langle\psi|\mathrm{e}^{-iHt}|\psi\rangle}\mathrm{e}^{iEt}dt}
+->
 
 \psi(t) is computed using the [Temporal propagation](Temporal_propagation) method.
 For the standard
