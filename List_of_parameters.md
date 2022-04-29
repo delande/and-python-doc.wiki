@@ -88,7 +88,10 @@ should be an integer along each axis. It is rounded (i.e. modified) so that this
 
 
 ### **[Spectral]** section
-
+* _resolution_: float, mandatory. Resolution of the spectral function. 
+* _e_min_: float, optional (no default).
+* _e_max_: float, optional (no default). If both _e_min_ and _e_max_ are set, the spectral function will be computed between _e_min_ and _e_max_. Because it uses a time->energy Fourier transform, the true spectral function is folded in the [_e_min_, _e_max_] interval. Beware of aliasing! If _e_max_-_e_min_ is not an integer multiple of _resolution_, the interval will be slighted enlarged, but _resolution_ is not modified.
+* _range_: float, not used and optional if _e_min_ and _e_max_ are set, mandatory (no default) otherwise. This sets the interval oever whiche the spectral function is computed to [-_range_/2,+_range_/2].  
 ### **[Diagonalization]** section
 
 ### **[Lyapounov]** section
