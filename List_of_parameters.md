@@ -12,7 +12,7 @@ This page describes the available parameters in a parameter file, listed by sect
 * _boundary_condition_1_, _boundary_condition_2_...: string, mandatory. The boundary condition along each axis. Can be either _periodic_ or _open_.
 * _one_over_mass_: float, optional (default: 1.0). The inverse of the mass is the kinetic energy of the system p^2/2m. _one_over_mass_=2.0 together wtith _delta_i_=1.0 might be useful for simulating the Anderson model 
 * _use_mkl_fft_: boolean, optional (default: True). Whether to use the MKL library for Fast Fourier transforms. If False, or if the MKL library is not found, the _numpy.fft_ routines are used.
-* __use_mkl_random_: boolean, optional (default: True). Whether to use the MKL library for Random Number generation. If False, or if the MKL library is not found, the _numpy.random_ routines are used.
+* _use_mkl_random_: boolean, optional (default: True). Whether to use the MKL library for Random Number generation. If False, or if the MKL library is not found, the _numpy.random_ routines are used.
 
 ### **[Disorder]** section
 
