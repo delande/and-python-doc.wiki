@@ -24,7 +24,7 @@ regensburg: Gaussian distribution on each site, with Gaussian spatial correlatio
 konstanz: speckle (Rayleigh) distribution on each site, with Gaussian spatial correlation function.
 nice: same as anderson_uniform, with additional non-diagonal disorder. Works only in dimension 1, without spin.
 </pre>
-Other types, such as speckle or singapore, are not yet implemented.
+Other types, such as _speckle_ or _singapore_, are not yet implemented.
 * _correlation_length_: float, optional (defautl:0.0). The correlation length for correlated disorder types. Isotropic in the current version, but anistropic should be added. For Gaussian correlation, the spatial correlation function is proportional to exp(-0.5*r^2/(correlation_length)^2).
 * _V0_: float, optional (default: 0.0). **The disorder strength**. For uniform distribution, the random disorder is chosen uniformly in [-V0/2,V0/2]. For Gaussian distribution, it is a normal distribution with zero mean and V0^2 variance, i.e. P(V)=exp(-0.5*V^2/V0^2)/sqrt(2*pi*V0^2). Takes automatically into account the correlation length for correlated potentials.
 * _non_diagonal_disorder_strength_: float, optional (default: 0.0). The non diagonal disorder strength for the _nice_ disorder type.
