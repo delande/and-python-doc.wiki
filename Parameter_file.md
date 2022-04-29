@@ -4,7 +4,7 @@ The parameter file is an ASCII file containing several sections and, in each sec
 
 At the moment, the list of mandatory sections and parameters is too large. This will be reduced in a near future.
 
-The list of sections is presented in [List_of_sections], the list of parameters in [List_of_parameters].
+The list of sections is presented in [List_of_sections](List_of_sections), the list of parameters in [List_of_parameters].
 
 ## Example ##
 This example file is _params_minimal.dat_ in the _spectral_function_ subdirectory.
