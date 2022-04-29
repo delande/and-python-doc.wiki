@@ -6,6 +6,23 @@ At the moment, the list of mandatory sections and parameters is too large. This 
 
 The list of sections is presented in the [List of sections](List_of_sections) page, the list of parameters in the [List of parameters](List_of_parameters) page.
 
+Each section in the parameter file is introduced by a banner such as as:
+
+`[Section_name]`
+
+followed by a list of parameters for this section, one per line, of the form:
+
+`parameter_name = value`
+
+Each _Section_name_ and _parameter_name_ must be an ASCII string without white space. I restrict to the standard 7bit ASCII table, without any special character or accent.
+
+Depending on the parameter, the _value_ can be an integer, a float or a string.
+
+The order of the sections and, inside each section, the order of the parameters do not matter.
+
+In principle, there could be the same parameter name in different sections, I tend to avoid it, as it may be confusing.
+
+
 ## Example ##
 This example file is _params_minimal.dat_ in the _spectral_function_ subdirectory.
 <pre>
