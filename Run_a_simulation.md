@@ -49,8 +49,8 @@ Provided the number of disorder realizations is an integer multiple of NN, the r
 # Some useful(?) scripts
 The following list of scripts are just examples of what can be ran, mostly following the list of physical quantities of interest in [Physics](Physics). Note that much more examples should be given, exploring the various capacities of the project. This is left for a near future.
 * Compute the inverse participation ratio of some eingestates using exact diagonalization. The script is in  the subdirectory _diag/compute_IPR.py_. See [Compute IPR](Compute_IPR) for details on the parameters.
-* Compute the localization length using the transfer matrix method. The script is in the directory _lyapounov/compute_lyaponov_vs_energy.py_. See [Compute localization length](Compute_localization_length) for details on the parameters.
+* Compute the localization length using the transfer matrix method. The script is in the subdirectory _lyapounov/compute_lyaponov_vs_energy.py_. See [Compute localization length](Compute_localization_length) for details on the parameters.
 * Compute the propagation of some initial state. The script is in the subdirectory _prop/compute_prop.py_. See [Compute temporal propagation](Compute_temporal_propagation) for details on the parameters.
-* Compute the spectral function or the density of states. The script is in the subidrectory _spectral_function/compute_spectral_function.py_. See [Compute spectral function and density of states](Compute_spectral_function_and_density_of_states) for details on the parameters.
+* Compute the spectral function or the density of states. The script is in the subdirectory _spectral_function/compute_spectral_function.py_. See [Compute spectral function and density of states](Compute_spectral_function_and_density_of_states) for details on the parameters.
 
 In any case, the pages [Parameter file](Parameter_file), [List of sections](List_of_sections) and [List of parameters](List_of_parameters) contain the documentation on how to set various parameters.
