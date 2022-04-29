@@ -27,6 +27,24 @@ Optional section, but mandatory for temporal propagation and spectral function. 
 
 * **[Propagation]**
 
+Optional section, but mandatory for temporal propagation and spectral function. It is where the numerical method used for propagation is given.
+
+* **[Measurement]**
+
+Optional section, but mandatory for temporal propagation and spectral function (although it can be empty for spectral function; a bug/feature to be fixed). This section describes quantities whihc can be measured during the temporal propagation. Long and complex.
+
+* **[Spectral]**
+
+Optional section, but mandatory for spectral function and density of states. It describes parameters such as the resolution and the range of the spectral function.
+
+* **[Diagonalization]**
+
+Optional section, but mandatory for exact diagonalization. It describes the method and parameters for exact diaognalization.
+
+* **[Lyapounov] **
+
+Optional section, but mandatory for the calculation of localization length by the tranfer matrix method. 
+
  
 
  
