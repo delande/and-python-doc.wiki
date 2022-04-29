@@ -21,7 +21,7 @@ and its average value is:
 The spectral function can be computed by Fourier transform of the autocorrelation
 function:
 
-<img src="https://render.githubusercontent.com/render/math?math=\Large{C(t) = <\psi(0)|\psi(t)>}">
+<img src="https://render.githubusercontent.com/render/math?math=\Large{C(t) = <\psi(0)|\psi(t)> = <\psi(0)|\mathrm{e}^{-iHt}|\psi(0)>}">
 
 and:
 
