@@ -26,6 +26,17 @@ where NN is the number of cores for the parallel computation.
 
 Two exemples of (working?) parameter files are given. The _params_1d_so.dat_ and _params_1d_so_jj.dat_ are apparently buggy |-(.
 
+If you have the message:
+
+`Warning, no chebyshev C library found, this uses the slow Python version!`
+
+this means that you do not use the fast C versions for some computations. This will of course slow down the calculation. If you are on a LKB machine, you should probably try to load the _intel_ module using:
+
+`module load intel`
+
+and rerun the script.
+
+
 ### params_1d.dat ###
 The script runs in less than one second on my computer. It prints (your output will be slightly different):
 <pre>
