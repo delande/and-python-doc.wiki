@@ -38,6 +38,8 @@ For the standard
 spectral function, \psi(0) is a plane wave, but the program allows any initial
 state. 
 
+From its definition, the spectral function computed for the state \psi(0) is exactly equal to the spectral function computed for the initial state \psi(t). In other words, it is preserved during the temporal evolution.
+
 One has to specify the required energy resolution (which will give the total
 propagation time 2\pi/energy_resolution) and the total energy range: because of 
 the performed FFT, the spectrum is folded in an interval Delta E = 2\pi/dt,
@@ -50,7 +52,7 @@ time->energy is usually negligible.
 ### Gross-Pitaevskii equation
 
 The spectral function can be computed in the interacting case, simply as the
-Fourier transform of C(t), but there are various possibilities. One may, in the definition of the spectral function, incorporate or not the nonlinear interaction. That is define the function C(t) by:
+Fourier transform of C(t), but there are various possibilities. In any case, in contrast with the Schroedinger equation, the spectral function is not preserved during the temporal evolution. One may, in the definition of the spectral function, incorporate or not the nonlinear interaction. That is define the function C(t) by:
 
 <img src="https://render.githubusercontent.com/render/math?math=\Large{C(t) = <\psi(0)|\psi(t)> = <\psi(0)|U(t)|\psi(0)>}">
 
