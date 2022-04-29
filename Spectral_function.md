@@ -19,9 +19,11 @@ and its average value is:
 ### Schroedinger equation
 
 The spectral function can be computed by Fourier transform of the autocorrelation
-function C(t)=<\psi(0)|\psi(t)>, with \psi(0)=\psi:
+function:
 
 <img src="https://render.githubusercontent.com/render/math?math=\Large{C(t) = <\psi(0)|\psi(t)>}">
+
+<img src="https://render.githubusercontent.com/render/math?math=\Large{A_\psi(E)=\frac{1}{\pi}\Re\int_0^{\infty}{\overline{\langle\psi|\mathrm{e}^{-iHt}|\psi\rangle}\mathrm{e}^{iEt}dt}">
 
 ![f4]
 
