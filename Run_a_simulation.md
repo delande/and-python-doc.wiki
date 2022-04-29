@@ -49,6 +49,6 @@ Provided the number of disorder realizations is an integer multiple of NN, the r
 # Some useful(?) scripts
 The following list of scripts are just examples of what can be ran, mostly following the list of physical quantities of interest in [Physics](Physics). Note that much more examples should be given, exploring the various capacities of the project. This is left for a near future.
 * Compute the inverse participation ratio of some eingestates using exact diagonalization. The script is in  the subdirectory _diag/compute_IPR.py_. See [Compute IPR](Compute_IPR) for details on the parameters.
-* Compute the localization length using the transfer matrix method. The script is in the directory _lyapounov/compute_lyaponov_vs_energy.py_. See [Localization length] for details on the parameters.
-* Compute the propagation of some initial state. The script is in the subdirectory _prop/compute_prop.py_. See [Temporal propagation] for details on the parameters.
-* Compute the spectral function or the desnity of states. The script is in the subidrectory _spectral_function/compute_spectral_function.py_. See [Spectral function and density of states] for details on the parameters.
+* Compute the localization length using the transfer matrix method. The script is in the directory _lyapounov/compute_lyaponov_vs_energy.py_. See [Localization length](Localization_length) for details on the parameters.
+* Compute the propagation of some initial state. The script is in the subdirectory _prop/compute_prop.py_. See [Temporal propagation](Temporal_propagation) for details on the parameters.
+* Compute the spectral function or the desnity of states. The script is in the subidrectory _spectral_function/compute_spectral_function.py_. See [Spectral function and density of states](Spectral_function_and_density_of_states) for details on the parameters.
