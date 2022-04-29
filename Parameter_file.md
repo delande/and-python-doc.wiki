@@ -16,7 +16,7 @@ followed by a list of parameters for this section, one per line, of the form:
 
 Each _Section_name_ and _parameter_name_ must be an ASCII string without white space. I restrict to the standard 7bit ASCII table, without any special character or accent.
 
-Depending on the parameter, the _value_ can be an integer, a float or a string.
+Depending on the parameter, the _value_ can be an integer, a float, a boolean or a string.
 
 The order of the sections and, inside each section, the order of the parameters do not matter.
 
