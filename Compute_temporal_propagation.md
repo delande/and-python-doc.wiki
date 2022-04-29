@@ -52,7 +52,7 @@ Total_CPU time       = 0.619
 It creates 9 files:
 * _potential.dat_, containing the (averaged) potential.
 * _potential_correlation.dat_, which contains the potential correlation function (a delta-peak at the origin + numerical noise).
-*_dispersion.dat_, which should contain something like:
+* _dispersion.dat_, which should contain something like:
 <pre>
 # Script ran by delande on machine meteor
 # Name of python script:  /home/delande/git/and-python/prop/compute_prop.py
@@ -156,3 +156,11 @@ It creates 9 files:
 </pre>
 which shows little, except energy conservation.
 * 6 files _g1_intermediate_n.dat_ (with _n_=0,1,2,3,4,5) which contain the g1 function at increasing times. It is flat at _n_=0, and more or exponentially shaped around the origin at longer times.
+ 
+### params_2d.dat ###
+This is an example in dimension 2, which runs in few seconds. It produces:
+* _potential.dat_
+* _potential_correlation.dat_, which is not a delta-peak, but a Gaussian around the origin because this is a Regensburg type of disorder.
+* _dispersion.dat_, again showing energy conservation.
+* _g1_intermediate_n.dat_. For _n_=0, it oscillates in space because of the non-zero initial momentum. For _n_=1, it is more or less isotropic with a structure of rings.
+* _density_intermediate_n.dat_. For _n_=0_, it is flat, as expected. For _n_=1, it displays fluctuations in space, which become smaller if you increase the number of disorder realisations.
