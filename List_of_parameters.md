@@ -15,16 +15,18 @@ This page describes the available parameters in a parameter file, listed by sect
 * _use_mkl_random_: boolean, optional (default: True). Whether to use the MKL library for Random Number generation. If False, or if the MKL library is not found, the _numpy.random_ routines are used.
 
 ### **[Disorder]** section
-* _disorder_type_: string, optional (default: anderson_gaussian). The disorder type. The known types are:
+* _type_: string, optional (default: anderson_gaussian). The disorder type. The known types are:
 <pre>
 anderson_gaussian: Gaussian distribution on each site, uncorrelated.
 anderson_uniform: Uniform distribution on each site, uncorrelated.
 anderson_cauchy: Cauchy (Lorentzian) distribution on each site, uncorrelated (not tested).
 regensburg: Gaussian distribution on each site, with Gaussian spatial correlation function.
 konstanz: speckle (Rayleigh) distribution on each site, with Gaussian spatial correlation function.
-nice: same as anderson_uniform, with additional non-diagonal disorder.
+nice: same as anderson_uniform, with additional non-diagonal disorder. Works only in dimension 1, without spin.
 </pre>
 Other types, such as speckle or singapore, are not yet implemented.
+* _correlation_length_: float, optional (defautl:0.0). The correlation length for correlated disorder types. Isotropic in the current version, but anistropic should be added. For Gaussian correlation, the spatial correlation function is proportional to exp(-0.5*r^2/(correlation_length)^2).
+* _V0_: float, optional (default: 0.0). **The disorder strength**. For uniform distribution, the random disorder is chosen uniformly in [-V0/2,V0/2]. For Gaussian distribution, it is a normal distribution with zero mean and V0^2 variance, i.e. P(V)=exp(-0.5*V^2/V0^2)/sqrt(2*pi*V0^2). 
 
 ### **[Averaging]** section
 * _n_config_: int, optional (default: 1). Total number of disorder configurations over which the averaging is performed. For a MPI run, the code performs the same number of configurations per process, so that the total number of configurations is the smallest integer multiple of the number of processes, larger or equal to _n_config_.
