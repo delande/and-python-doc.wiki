@@ -85,6 +85,18 @@ should be an integer along each axis. It is rounded (i.e. modified) so that this
 * _accurate_bounds_: boolean, optional (default: False). When the Chebyshev method is used, one must find an interval on the real axis containing all the spectrum of the Hamiltonian (otherwise, disaster guaranteed). By default, the program uses conservative bounds which should never fail. If _accurate_bounds_ is True, the program tries to optimise the bounds. this may speed up the code (reducing the order of the Chebyshev expansion), but has an initial cost to find optimized bounds. If _t_max_ is very large, this optimization may be worth the extra cost.
 
 ### **[Measurement]** section
+* _delta_t_dispersion_: float, optional (default: _delta_t_ from the [Propagation] section). The temporal propagation code can measure several observables. The ones under the name "dispersion" are expectation values of position, momentum, energy... Which quantities are computed depend on the other parameters in this section (see below). They are all printed in a file named _dispersion.dat_.
+They are computed for times multiple of _delta_t_dispersion_. If _delta_t_dispersion_ is not an integer multiple of _delta_t_, the latter parameter is adjusted. In each line of _dispersion.dat_, the first column is the time, the other columns the various quantities measured.
+* _dispersion_position_: boolean, optional (default: False). Whether the expectation value of the position along each axis is computed at times multiple of _delta_t_dispersion_ and printed in _dispersion.dat_.
+* _dispersion_position2_: boolean, optional (default: False). Whether the expectation value of the squared position along each axis is computed at times multiple of _delta_t_dispersion_ and printed in _dispersion.dat_. 
+* _dispersion_momentum_: boolean, optional (default: False). Whether the expectation value of the momentum along each axis is computed at times multiple of _delta_t_dispersion_ and printed in _dispersion.dat_.
+* _dispersion_energy_: boolean, optional (default: False). Whether the expectation value of the energy is computed at times multiple of _delta_t_dispersion_ and printed in _dispersion.dat_. Both the total energy (conserved during the temporal evolution, even for the nonlinear Gross-Pitaevskii equation) and the nonlinear energy (zero for the Schroedinger equation) are computed and printed.
+* _autocorrelation_: boolean, optional, default: False). Whether the autocorrelation function <\psi(0)|\psi(t)> is computed at times multiple of _delta_t_dispersion_ and printed in _dispersion.dat_.
+* _dispersion_variance_: boolean, optional (default: False). If set to True, not only the average values (averaged over disorder realizations) of the quantum expectation values are computed, but also the variances over disorder_realizations. Not to be confused with the 'quantum" variance, such as the <O^2>-<O>^2, with O an observable and <> denotes the expectation value.
+* _delta_t_density: float, optional (default: _t_max_ from the [Propagation] section). This is how often the density in configuration space or momentum space is measured and printed in files named _density_intermediate_XX.dat_ and/or _density_momentum_intermedaite_XX.dat_ , where XX is an integer measuring the time XX*_delta_t_density_ at which the density is measured and printed.
+* _density_: boolean, optional (default: False). Whether to measure and print the density in configuration space (see parameter _delta_t_density_).
+* _density_momentum_: boolean, optional (default: False). Whether to measure and print the density in momentum space (see parameter _delta_t_density_).
+* 
 
 
 ### **[Spectral]** section
