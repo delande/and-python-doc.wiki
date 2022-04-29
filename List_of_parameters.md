@@ -7,9 +7,9 @@ This page describes the available parameters in a parameter file, listed by sect
 
 ### **[System]** section
 * _dimension_: int, optional (default: 1). The dimension of the system. Can be any positive integer. Well tested for _dimension_=1, 2 and 3. Only hyper-rectangular grids and hyper-rectangular geometries are supported.  
-* _size_1_, _size_2_, etc.: float, mandatory. The size of the system along each axis, for the _dimension_ dimensions. Sizes beyond _dimension_ are ignored. 
-* _delta_1_, _delta_2_, etc.: float, mandatory. The spatial discretisation step along each axis. 
-* _boundary_condition_1_, _boundary_condition_2_, etc.: string mandatory. The boundary condition along each axis. Can be either _periodic_ or _open_.
+* _size_1_, _size_2_...: float, mandatory. The size of the system along each axis, for the _dimension_ dimensions. Sizes beyond _dimension_ are ignored. 
+* _delta_1_, _delta_2_...: float, mandatory. The spatial discretisation step along each axis. 
+* _boundary_condition_1_, _boundary_condition_2_...: string mandatory. The boundary condition along each axis. Can be either _periodic_ or _open_.
 * _one_over_mass_: float, optional (default: 1.0). The inverse of the mass is the kinetic energy of the system p^2/2m. _one_over_mass_=2.0 together wtith _delta_i_=1.0 might be useful for simulating the Anderson model 
 
 ### **[Disorder]** section
