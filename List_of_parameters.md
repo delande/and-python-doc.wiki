@@ -92,7 +92,8 @@ should be an integer along each axis. It is rounded (i.e. modified) so that this
 * _e_min_: float, optional (no default).
 * _e_max_: float, optional (no default). If both _e_min_ and _e_max_ are set, the spectral function will be computed between _e_min_ and _e_max_. Because it uses a time->energy Fourier transform, the true spectral function is folded in the [_e_min_, _e_max_] interval. Beware of aliasing! If _e_max_-_e_min_ is not an integer multiple of _resolution_, the interval will be slighted enlarged, but _resolution_ is not modified.
 * _range_: float, not used and optional if _e_min_ and _e_max_ are set, mandatory (no default) otherwise. This sets the interval over which the spectral function is computed to [-_range_/2,+_range_/2].  
-* _multiplicative_factor_for_interaction_: float, optional (default: 0.0). 
+* _multiplicative_factor_for_interaction_: float, optional (default: 0.0). Only meaningful for the Gross-Pitaevskii equation with non-zero nonlinear interaction. Can be ignored otherwise. As discussed in the [Spectral function](Spectral_function) page, there are several ways to define the spectral function for the Gross-Pitavskii equation. _multiplicative_factor_for_interaction_ is the \alpha parameter in the [Spectral function](Spectral_function) page. 0 means pure Schroedinger spectral function, 1 means Gross-Pitaevksii propagation. Both choices do not preserve the average energy during propagation. _multiplicative_factor_for_interaction_=1/2 preserves the average energy. 
+
 ### **[Diagonalization]** section
 
 ### **[Lyapounov]** section
