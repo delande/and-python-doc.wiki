@@ -1,7 +1,7 @@
 Running a simulation requires two things:
 * A Python script which calls the proper sequence of routines from the module [Anderson](Anderson_module).
-* A file containing the parameters of the simulation.
-
+* A file containing the parameters of the simulation. see [Parameter file](Parameter_file) for a detailed discussion of such a file
+.
 The simplest method for running a script is to type from a command line (requires of course an environment with a python3 interprer and proper access to the needed modules):
 
 `python name_of_script name_of_parameter_file`
