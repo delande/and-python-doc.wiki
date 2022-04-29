@@ -6,7 +6,8 @@ This page describes the available parameters in a parameter file, listed by sect
 
 
 ### **[System]** section
-*   
+* _dimension_: int, optional (default: 1). The dimension of the system. Can be any positive integer. Well tested for _dimension_=1, 2 and 3. Only hyper-rectangular grids and hyper-rectangular geometries are supported.  
+
 ### **[Disorder]** section
 
 ### **[Averaging]** section
