@@ -1,1 +1,1 @@
-Here is a list of the possible sections in a parameter file. The parameters in each section are presented in the [List_of_parameters](List of parameters) page.
+Here is a list of the possible sections in a parameter file. The parameters in each section are presented in the [List of parameters](List_of_parameters) page.
