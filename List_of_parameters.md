@@ -80,7 +80,8 @@ should be an integer along each axis. It is rounded (i.e. modified) so that this
 * _data_layout_: string, optional (default: complex). The wavefunction is represented by a complex multi-dimensional array. Internally, t can be stored as a complex numpy array (if _data_layout_=complex) or as two consecutive real numpy arrays storing the real and imaginary parts (if _data_layout_=real). It should not affect the results, but the speed can be slightly different because of it uses the cache. The differences in speed is most often very small, so that this parameter can be safely omitted. 
 * _t_max_: float, optional (default: 0.0). The total propagation time. Should not be needed for the calculation of the spectral function. Bug to be fixed.
 * _delta_t_: float, optional (default: 0.0). The time step for the temporal propgation. Note that the default value 0.0 is very stupid, as it crashes the program (bug to be fixed). Internally, the program may use smaller time steps, but it is guaranteed to pause at each mutiple of _delta_t_, restarting until _t_max_. This is an important parameter, especially for the Chebyshev method. A too small value will produce a small maximum Chebyshev order (printed at the end of the calculation), reducing efficiency. A too large value for the Gross-Pitaevskii equation using the Chebyshev method will produce a too large maximal nonlinear phase (printed at the end of the calculation). A nonlinear phase below 1.e-2 means that the calculation is ok. Between 1.e-2 and 1.e-1, be careful.  Above 1.e-1, the results are almost surely rotten.
- 
+* _want_ctypes_: boolean, optional (default: True). Most routines are written in Python, with the help of Numpy and Scipy (whose internal routines may be written in C). For the most computationally intensive routines, one can use instead a specific C code using the 
+[https://docs.python.org/3/library/ctypes.html](ctypes) library. 
 
 ### **[Measurement]** section
 
