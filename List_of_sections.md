@@ -1,5 +1,7 @@
 Here is a list of the possible sections in a parameter file. The parameters in each section are presented in the [List of parameters](List_of_parameters) page.
 
+If there is some unexpected error/problem dealing with parameters or sections, the code is contained in _anderson/io.py_ in the routine _parse_parameter_file_ at the beginning of the file.
+
 * **[System]**
 
 Mandatory section, where the dimension, size, discretisation step, boundary condition... are given. This specifies the geometry of the system, but also information on the disorder-free Hamiltonian.
