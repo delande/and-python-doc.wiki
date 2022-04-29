@@ -165,7 +165,3 @@ it should produce an output file named _spectral_function.dat_ (and _temporal_au
 4.000000000000000000e+00 1.763602860244334325e-02
 </pre>
 
-## Sections ## 
-Here is a list of sections. The full list of parameters follows below.
-
-## Parameters ##
