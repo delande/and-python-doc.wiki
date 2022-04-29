@@ -31,13 +31,22 @@ Other types, such as _speckle_ or _singapore_, are not yet implemented.
 * _b_: int, optional (default: 1). The number of lower diagonals for the _nice_ disorder type.
 * _randomize_hamiltonian_: boolean, optional (default: True). Whether to use a different disorder realization for each configuration.
 
-
-
 ### **[Averaging]** section
 * _n_config_: int, optional (default: 1). Total number of disorder configurations over which the averaging is performed. For a MPI run, the code performs the same number of configurations per process, so that the total number of configurations is the smallest integer multiple of the number of processes, larger or equal to _n_config_.
+
 ### **[Spin]** section
+* _spin_one_half_: boolean, optional (default: False). If False, the code will not use any internal degree of freedom. If True, each site has 
+a 2-component spinor. Currently tested only in dimension 1.
+* _gamma_: float, optional (default: 0).
+* _Omega_: float, optional (default: 0).
+* _beta_: float, optional (default: 0).
+* _delta_: float, optional (default: 0).
+* _h_: float, optional (default: 0). These 5 parameters refer to the strength of various operators in the Hamiltonian: spin-orbit coupling, spin components, etc. Refer to the _anderson/hamiltonian.py_ file for the definition of the parameters and operators.
+ 
 
 ### **[Nonlinearity]** section
+* _g_over_volume_: float, optional (no default). As the wavefunction is normalized to unity over the volume of the system, 1/volume is the average density rho0. Thus this parameter, if present, is g*rho0. Used in the simulations of the Gross-Pitaevskii equation.
+* _g_: float, optional (default: 0.0). If _g_over_volume_ is not present, the parameter _g_ is used as the nonlinear strength in the Gross-Pitaevskii equation.
 
 ### **[Wavefunction]** section
 
