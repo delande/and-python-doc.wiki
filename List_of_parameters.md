@@ -20,7 +20,12 @@ This page describes the available parameters in a parameter file, listed by sect
 anderson_gaussian: Gaussian distribution on each site, uncorrelated.
 anderson_uniform: Uniform distribution on each site, uncorrelated.
 anderson_cauchy: Cauchy (Lorentzian) distribution on each site, uncorrelated (not tested).
+regensburg: Gaussian distribution on each site, with Gaussian spatial correlation function.
+konstanz: speckle (Rayleigh) distribution on each site, with Gaussian spatial correlation function.
+nice: same as anderson_uniform, with additional non-diagonal disorder.
 </pre>
+Other types, such as speckle or singapore, are not yet implemented.
+
 ### **[Averaging]** section
 * _n_config_: int, optional (default: 1). Total number of disorder configurations over which the averaging is performed. For a MPI run, the code performs the same number of configurations per process, so that the total number of configurations is the smallest integer multiple of the number of processes, larger or equal to _n_config_.
 ### **[Spin]** section
