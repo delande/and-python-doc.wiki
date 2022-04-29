@@ -50,5 +50,6 @@ time->energy is usually negligible.
 ### Gross-Pitaevskii equation
 
 The spectral function can be computed in the interacting case, simply as the
-Fourier transform of the nonlinear C(t), but its physical meaning is not 
-completely clear.
+Fourier transform of C(t), but there are various possibilities. One may, in the definition of the spectral function, incorporate or not the nonlinear interaction. That is define the function C(t) by:
+
+<img src="https://render.githubusercontent.com/render/math?math=\Large{C(t) = <\psi(0)|\psi(t)> = <\psi(0)|U(t)|\psi(0)>}">
