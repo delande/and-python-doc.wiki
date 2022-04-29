@@ -53,7 +53,9 @@ resolution = 0.1
 </pre>
 
 When ran with:
+
 `python compute_spectral_function.py params_minimal.dat`
+
 it should produce an output file named _spectral_function.dat_ (and _temporal_autocorrelation.dat_ that you should ignore) containing something like:
 <pre>
 # Script ran by delande on machine meteor
