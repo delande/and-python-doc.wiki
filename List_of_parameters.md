@@ -96,5 +96,17 @@ should be an integer along each axis. It is rounded (i.e. modified) so that this
 
 ### **[Diagonalization]** section
 * _method_: string, optional (default: sparse). This parameter is the method used for diagonalizing the Hamiltonian. Can be _lapack_ or _sparse_.  If equal to _lapack_, a [Lapack](http://www.netlib.org/lapack/) routine is used to fully diagonalize the Hamiltonian. If equal to _sparse_, a [scipy.sparse.linalg](https://docs.scipy.org/doc/scipy/reference/sparse.linalg.html) routine is used to compute a limited number of eigenvalues/eigenvectors. 
-### **[Lyapounov]** section
+* _number_of_eigenvalues_: int, optional (default: 1). The number of eigenvalues computed when using sparse diagonalization.
+* _targeted_energy_: float, mandatory. The energy around which eigenvalues are selected. The _number_of_eigenvalues_ selected eigenvalues are (more or less) the closest ones to _targeted_energy_.
+* _IPR_min_: float, optional (default: 0.0). The smallest IPR included in the calculation.
+* _IPR_max_: float, optional (default: 1.0). The largest IPR included in the calculation.
+* _number_of_bins_: int, optional (default: 1). An histogram of the IPRs in the range [_IPR_min_,_IPR_max_] is built, with _number_of_bins_ bins. Note that the default value 1 is probably stupid.
 
+### **[Lyapounov]** section
+* _e_min_: float, optional (default: 0.0).
+* _e_max_: float, optional (default: 0.0).
+* _number_of_e_steps_: int, optional (default: 0). The localization length (inverse of the Lyapounov exponent) is computed in the energy interval [_e_min_,_e_max_] divided in _number_of_e_steps_+1 intervals. Note that the _e_min_ and _e_max_ parameters are also used in the [Spectral] section, with a different meaning, which is probably confusing. To be fixed.
+* _want_ctypes_: boolean, optional (default: True). Most routines are written in Python, with the help of Numpy and Scipy (whose internal routines may be written in C). For the most computationally intensive routines, one can use instead a specific C code using the 
+[ctypes](https://docs.python.org/3/library/ctypes.html) library. This may speed up the code by one order of magnitude. The details are described in the [Use of ctypes](Use_of_ctypes) page. If you want to use these ctypes routines, set _want_ctypes_ to True. Otherwise, pure Python routines are used. Note that it may happen that ctypes is not available on your system, or that it cannot find the requested routines. in such a case, a message is printed and the Python version is used. Works only in dimension 1.
+* _e_histogram: float, optional (default: 0.0). BROKEN! At the energy _e_histogram_, the code computes an histogram of the values of ther lyapounov exponent, for the various disorder configurations.
+* _lyapounov_min_, _lyapounov_max_: float, optional (default: 0.0). BROKEN! Minimum and maximum for the histogram of Lyapounov. The number of bins is not set, maybe borrowed from the [Diagonalization] section. Do not use!
