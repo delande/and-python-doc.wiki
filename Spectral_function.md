@@ -21,6 +21,8 @@ and its average value is:
 The spectral function can be computed by Fourier transform of the autocorrelation
 function C(t)=<\psi(0)|\psi(t)>, with \psi(0)=\psi:
 
+<img src="https://render.githubusercontent.com/render/math?math=\Large{\nu(E)=\int{\frac{d^d\bf{k}}{(2\pi)^d}\%20<\bf{k}|\overline{\delta(H-E)}|\bf{k}>}}">
+
 ![f4]
 
 [f4]: http://chart.apis.google.com/chart?cht=tx&chl=A_\psi(E)=\frac{1}{\pi}\Re\int_0^{\infty}{\overline{\langle\psi|\mathrm{e}^{-iHt}|\psi\rangle}\mathrm{e}^{iEt}dt}
