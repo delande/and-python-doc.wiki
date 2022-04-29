@@ -15,6 +15,9 @@ This page describes the available parameters in a parameter file, listed by sect
 * _use_mkl_random_: boolean, optional (default: True). Whether to use the MKL library for Random Number generation. If False, or if the MKL library is not found, the _numpy.random_ routines are used.
 
 ### **[Disorder]** section
+* _disorder_type_: string, optional (default: anderson_gaussian). The disorder type. The known types are:
+> toto
+> toto2
 
 ### **[Averaging]** section
 * _n_config_: int, optional (default: 1). Total number of disorder configurations over which the averaging is performed. For a MPI run, the code performs the same number of configurations per process, so that the total number of configurations is the smallest integer multiple of the number of processes, larger or equal to _n_config_.
