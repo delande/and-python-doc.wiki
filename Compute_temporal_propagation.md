@@ -155,4 +155,4 @@ It creates 9 files:
 1.000000000000000000e+02 1.681789716271541151e-03 0.000000000000000000e+00
 </pre>
 which shows little, except energy conservation.
-* 6 files _g1_intermediate_n.dat_ (with n=0,1,2,3,4,5) which contain the g1 function at increasing times. It is flat at t=0, amd more or exponentially shaped around the origin at longer times.
+* 6 files _g1_intermediate_n.dat_ (with _n_=0,1,2,3,4,5) which contain the g1 function at increasing times. It is flat at _n_=0, and more or exponentially shaped around the origin at longer times.
