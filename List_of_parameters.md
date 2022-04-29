@@ -26,7 +26,12 @@ nice: same as anderson_uniform, with additional non-diagonal disorder. Works onl
 </pre>
 Other types, such as speckle or singapore, are not yet implemented.
 * _correlation_length_: float, optional (defautl:0.0). The correlation length for correlated disorder types. Isotropic in the current version, but anistropic should be added. For Gaussian correlation, the spatial correlation function is proportional to exp(-0.5*r^2/(correlation_length)^2).
-* _V0_: float, optional (default: 0.0). **The disorder strength**. For uniform distribution, the random disorder is chosen uniformly in [-V0/2,V0/2]. For Gaussian distribution, it is a normal distribution with zero mean and V0^2 variance, i.e. P(V)=exp(-0.5*V^2/V0^2)/sqrt(2*pi*V0^2). 
+* _V0_: float, optional (default: 0.0). **The disorder strength**. For uniform distribution, the random disorder is chosen uniformly in [-V0/2,V0/2]. For Gaussian distribution, it is a normal distribution with zero mean and V0^2 variance, i.e. P(V)=exp(-0.5*V^2/V0^2)/sqrt(2*pi*V0^2). Takes automatically into account the correlation length for correlated potentials.
+* _non_diagonal_disorder_strength_: float, optional (default: 0.0). The non diagonal disorder strength for the _nice_ disorder type.
+* _b_: int, optional (default: 1). The number of lower diagonals for the _nice_ disorder type.
+* _randomize_hamiltonian_: boolean, optional (default: True). Whether to use a different disorder realization for each configuration.
+
+
 
 ### **[Averaging]** section
 * _n_config_: int, optional (default: 1). Total number of disorder configurations over which the averaging is performed. For a MPI run, the code performs the same number of configurations per process, so that the total number of configurations is the smallest integer multiple of the number of processes, larger or equal to _n_config_.
