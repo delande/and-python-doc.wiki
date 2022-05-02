@@ -73,6 +73,7 @@ Total_CPU time       = 2.260
 It creates 2 files:
 * _spectral_function.dat_, containing the spectral function.
 * _temporal_autocorrelation.dat_ which contains the averaged <\psi(t=0)|\psi(t)> vs. time t. This file is normally not needed if everything goes well.
+
 _spectral_function.dat_ should contain a peak centered around energy 0.19, maximum around 5.3 and full width at haf maximum around 0.12.
  
 ### params_density_of_states_1d.dat ###
@@ -84,7 +85,16 @@ initial_state = random
 The script also runs in less than 3 seconds and produces 2 files:
 * _density_of_states.dat_, containing the density of states.
 * _temporal_autocorrelation.dat_ which contains the averaged <\psi(t=0)|\psi(t)> vs. time t. This file is normally not needed if everything goes well.
+
 _density_of_states.dat_ should contain a (noisy) curve with a the characteristic U-shape of a 1d systems (something like 1/\sqrt{1-x^2} in the absence of disorder). The low-energy peak is slightly below 0, the high-energy one slightly above 8=2/delta_1^2.
+
+As an exercise, you should try as initial state in the parameter file:
+<pre>
+[Wavefunction]
+initial_state = point
+</pre>
+which starts from a wavefunction localized on a single site rather than a delta-correlated random one. The resulting density of states is more noisy, but should converge to the same limit when _n_config_ tends to infinity.
+
 
 ### params_density_of_states_1d.dat ###
 This is a similar example in dimension 2, which runs in few seconds (6.5s in my case). It produces again _density_of_states.dat_ and _temporal_autocorrelation.dat_. 
