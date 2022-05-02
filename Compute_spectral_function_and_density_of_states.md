@@ -96,7 +96,7 @@ initial_state = point
 which starts from a wavefunction localized on a single site rather than a delta-correlated random one. The resulting density of states is more noisy, but should converge to the same limit when _n_config_ tends to infinity.
 
 
-### params_density_of_states_1d.dat ###
+### params_density_of_states_2d.dat ###
 This is a similar example in dimension 2, which runs in few seconds (6.5s in my case). It produces again _density_of_states.dat_ and _temporal_autocorrelation.dat_. 
 
-The shape of the density of states is very different to the 1d case. It extends slightly below and above the zero-disorder interval [0,2/delta_1^2+2/delta_2^2=16], is essentially flat at low energy, with the remnant of the Van Hove singularity at energy 8.
+The shape of the density of states is very different from the 1d case. It extends slightly below and above the zero-disorder interval [0,2/delta_1^2+2/delta_2^2=16], is essentially flat at low energy, with the remnant of the Van Hove singularity at energy 8.
