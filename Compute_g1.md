@@ -1,3 +1,5 @@
+The example is in the directory _test/g1_ with the parameter file _params_g1_2d.dat_.
+ 
 The script _prop/compute_prop.py_ can be used to propagate in time an initial state and can compute the g1 function.
 
 I **strongly** recommend to use it from a directory which is not the one of the _and-python_ repository (e.g. obtained using git).
