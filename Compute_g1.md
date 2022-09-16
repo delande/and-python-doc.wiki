@@ -40,7 +40,8 @@ It corresponds to the data in Fig. 2 of T. Bardon-Brun et al, Phys. Rev. Researc
 
 When running on a standard desktop computer on one core, it should print something like:
 
-`Python script runs on machine : meteor
+<pre>
+Python script runs on machine : meteor
 Name of python script:  /home/delande/git/and-python/prop/compute_prop.py
 Name of parameter file: /home/delande/git/and-python/tests/g1/params_g1_2d.dat
 
@@ -58,7 +59,8 @@ Max order            = 6
 Expect time          = 0.102
 Dummy time           = 1.531
 Number of ops        = 8.6016e+10
-Total_CPU time       = 12.695`
+Total_CPU time       = 12.695
+</pre>
 
 The system size and the final time are slightly smaller than in the original figure, and the
 spatial discretization a bit too large, but the results are nevertheless good.
