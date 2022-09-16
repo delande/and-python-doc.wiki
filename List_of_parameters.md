@@ -63,7 +63,7 @@ chirped_wave_packet: like a Gaussian wave packet, but with additional chirp alon
 random: a state with complex Gaussian random amplitude on each site. Should be used for computing the density of states.
 gaussian_with_speckle: the sum of a standard gaussian wavepacket and of a speckle gaussian wavepacket. The speckle component is simply the standard gausian wavepacket multiplied by a complex Gaussian random number.
 gaussian_randomized: a spatially Gaussian enveloppe, but with complex Gaussian random amplitude on each site. Do not use, unless you konw exactly what you are doing.
-point: a state localized on a single site, at the origin (used for computing a density of states, but superseeded by _random_).
+point: a state localized on a single site, at the origin (used for computing a density of states, but superseeded by random).
 multi_point: for debugging only. A state localized on a sub-grid. Do not use, unless you know exactly what you are doing.
 </pre>
 * _k0_over_2_pi_1_, _k0_over_2_pi_2_...: float, mandatory for _plane_wave_, _gaussian_wave_packet_ and _chirped_wave_packet_. This is the wavevector (divided by 2*pi) along each axis. It should be compatible with periodic boundary conditions, that is _k0_over_2_pi_*_size_ 
