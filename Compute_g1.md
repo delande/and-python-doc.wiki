@@ -37,6 +37,29 @@ and rerun the script.
 **Example**
 
 It corresponds to the data in Fig. 2 of T. Bardon-Brun et al, Phys. Rev. Research 2, 013297 (2020).
+
+When running on a standard desktop computer on one core, it should print something like:
+delande@meteor:~/git/and-python/tests/g1$ python ../../prop/compute_prop.py params_g1_2d.dat 
+Python script runs on machine : meteor
+Name of python script:  /home/delande/git/and-python/prop/compute_prop.py
+Name of parameter file: /home/delande/git/and-python/tests/g1/params_g1_2d.dat
+
+Python script started on: Fri Sep 16 10:23:20 2022
+
+Total number of disorder realizations: 8
+Number of processes: 1
+
+Python script ended on: Fri Sep 16 10:23:33 2022
+Wallclock time 12.695 seconds
+
+CHE time             = 10.994
+Max nonlinear phase  = 0.183
+Max order            = 6
+Expect time          = 0.102
+Dummy time           = 1.531
+Number of ops        = 8.6016e+10
+Total_CPU time       = 12.695
+
 The system size and the final time are slightly smaller than in the original figure, and the
 spatial discretization a bit too large, but the results are nevertheless good.
 To compare with the original figure, distances have to be multiplied by 0.158 and times divided by 2.
