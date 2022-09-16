@@ -24,8 +24,7 @@ or, if you want to use MPI:
 
 where NN is the number of cores for the parallel computation.
 
-Two exemples of (working?) parameter files are given. The _params_1d_so.dat_ and _params_1d_so_jj.dat_ are apparently buggy |-(.
-
+Two exemples of (working?) parameter files are given.
 If you have the message:
 
 `Warning, no chebyshev C library found, this uses the slow Python version!`
