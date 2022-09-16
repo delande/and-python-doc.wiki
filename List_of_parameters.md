@@ -59,18 +59,21 @@ a 2-component spinor. Currently tested only in dimension 1.
 <pre>
 plane_wave: a plane wave characterized by its momentum (=wave vector).
 gaussian_wave_packet: a Gaussian wave packet charaterized by its average momentum and its width along each spatial dimension.
-chirped_wave_apcket: lile a Gaussian wave packet, but with additional chirp along each direction.
-point: a state localized on a single site, at the origin (useful for computing a density of states).
-random: a state with complex Gaussian random amplitude on eahc site. Should be used for computing the density of states.
-gaussian_randomized: a spatially Gaussian enveloppe, but with complex Gaussian random amplitude on each site. Work in progress.
+chirped_wave_packet: like a Gaussian wave packet, but with additional chirp along each direction.
+random: a state with complex Gaussian random amplitude on each site. Should be used for computing the density of states.
+gaussian_with_speckle: the sum of a standard gaussian wavepacket and of a speckle gaussian wavepacket. The speckle component is simply the standard gausian wavepacket multiplied by a complex Gaussian random number.
+gaussian_randomized: a spatially Gaussian enveloppe, but with complex Gaussian random amplitude on each site. Do not use, unless you konw exactly what you are doing.
+point: a state localized on a single site, at the origin (used for computing a density of states, but superseeded by _random_).
 multi_point: for debugging only. A state localized on a sub-grid. Do not use, unless you know exactly what you are doing.
 </pre>
 * _k0_over_2_pi_1_, _k0_over_2_pi_2_...: float, mandatory for _plane_wave_, _gaussian_wave_packet_ and _chirped_wave_packet_. This is the wavevector (divided by 2*pi) along each axis. It should be compatible with periodic boundary conditions, that is _k0_over_2_pi_*_size_ 
 should be an integer along each axis. It is rounded (i.e. modified) so that this condition is met. 
 * _sigma_0_1_, _sigma_0_2_...: float, mandatory for _gaussian_wave_packet_, _chirped_wave_packet_ and _gaussian_randomized_. This is the size of the wavepacket along each direction, so that the modulus (not squared) of the wavefunction is proportional to exp(-0.5*x^2/sigma_0^2) along each axis. 
 * _chirp_1, chirp_2_...: float, optional (default: 0.0). This is the chirp factor along each axis, for _chirp_wave_wacket_. It corresponds to a Gaussian wave packet multiplied by exp(i*chirp*x^2) along each axis.
-* _randomize_initial_state_: boolean, optional (default: False). Whether to take a different initial state fro each configuration. Meaningful only for _gaussian_randomized_ and _random_ types.
-* _minimum_distance_: float, optional (default:0.0). For debugging by experts only. Step of the sub-grid when using _multi_point_ type. Do not use, unless you know exactly what you are doing.
+* _randomize_initial_state_: boolean, optional (default: False). Whether to take a different initial state fro each configuration. Meaningful only for _gaussian_with_speckle_, _gaussian_randomized_ and _random_ types.
+* _wfc_correlation_length_: float, mandatory for _gaussian_with_speckle_. This is the correlation length of the speckle, so that its spatial correlation function is proportional to exp(-0.25*(r/wfc_correlation_length)**2).
+* _epsilon_speckle_: float, optional (default: 0.0). Used only for _gaussian_with_speckle_. The weight of the speckle component with respect to the standard gaussian wavepacket. 0.0 is a pure gaussian wavepacket, infinity is a pure speckle. Everything is normalized by dividing by sqrt(1+epsilon_speckle**2).
+* _minimum_distance_: float, optional (default: 0.0). For debugging by experts only. Step of the sub-grid when using _multi_point_ type. Do not use, unless you know exactly what you are doing.
 * _teta_: float, optional (default: 0.0). For spin systems, the angle defining the internal spin-1/2 state.
 * _teta_measurement_: float, optional (default: 0.0). For spin systems, the angle of the spin-1/2 state avec which to project after propagation.
 
