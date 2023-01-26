@@ -99,9 +99,8 @@ The input file is essentially identical to _params_spectral_function_1d.dat_, ex
 [Wavefunction]
 initial_state = random
 </pre>
-The script also runs in less than 3 seconds and produces 2 files:
+The script also runs in about 0.7 second (4 times faster than the old version) and produces 1 file:
 * _density_of_states.dat_, containing the density of states.
-* _temporal_autocorrelation.dat_ which contains the averaged <\psi(t=0)|\psi(t)> vs. time t. This file is normally not needed if everything goes well.
 
 _density_of_states.dat_ should contain a (noisy) curve with a the characteristic U-shape of a 1d systems (something like 1/\sqrt{1-x^2} in the absence of disorder). The low-energy peak is slightly below 0, the high-energy one slightly above 8=2/delta_1^2.
 
