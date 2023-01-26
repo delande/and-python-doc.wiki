@@ -7,19 +7,7 @@ You will find here information on the organisation of the project, both for the 
 [Implementation](Implementation)
 
 ### How to get it on your computer?
-The code is hosted on Github, in the repository _and-python_ owned by _delande_. It is a private repository, which can be used only by selected users. If you want to have access, please send an email to Dominique.Delande@lkb.upmc.fr. If your access is granted, you will receive a pair of private and public SSH keys, which you have to put in the _.ssh_ sub-directory in your home-directory (this is for Linux, should work also for MacOS, no support at all for M$Window$). In your _.ssh_ sub-directory, you should have the following two files with the proper rights:
-<pre>
- -rw-------  id_rsa_github
- -rw-r--r--  id_rsa_github.pub
-</pre>
-Note that the private key should be readable only by you (hence no `-rw-r--r--` right, only `-rw-------`).
-
-You should also add in your _.ssh/config_ file the following lines:
-<pre>
-Host github-and-python github.com
-  Hostname github.com
-  IdentityFile ~/.ssh/id_rsa_github
-</pre>  
+The code is hosted on Github, in the repository _and-python_ owned by _delande_. It is now  a public repository, which can be used by anybody. 
 
 In order to clone (=copy) the current version of _and-python_ on your computer, go to the proper directory where you want to install and type:
 
