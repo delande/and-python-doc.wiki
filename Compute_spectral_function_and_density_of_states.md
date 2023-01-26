@@ -4,7 +4,7 @@ I **strongly** recommend to use it from a directory which is not the one of the 
 
 Suppose you have created your local git repository by cloning the main one:
 
- `git clone git@github-and-python:delande/and-python.git`
+`git clone https://github.com/delande/and-python.git`
 
 or created a local copy by any method you like, in the directory _~/git/and-python_. Then, you copy the parameter file in a local directory:
 
@@ -30,21 +30,38 @@ If you have the message:
 
 `Warning, no chebyshev C library found, this uses the slow Python version!`
 
-this means that you do not use the fast C versions for some computations. This will of course slow down the calculation. If you are on a LKB machine, you should probably try to load the _intel_ module using:
+this means that you do not use the fast C versions for some computations. This will of course slow down the calculation. If you are on a LKB machine, you should probably try to load the _compiler_ module using:
 
-`module load intel`
+`module load compiler`
 
 and rerun the script.
 
 
 ### params_spectral_function_1d.dat ###
-The script runs in three seconds on my computer. It computes the spectral function for a 1d system with delta-correlated Gaussian potential (strength 0.2) for k=\pi/20. The interesting section of the parameter file is:
+The script runs in 1 second on my computer (3 times faster than the old version). It computes the spectral function for a 1d system with delta-correlated Gaussian potential (strength 0.2) for k=\pi/20. The interesting section of the parameter file is:
 <pre>
+dimension = 1
+# System size in natural units
+size_1 = 1000.
+# Spatial discretization
+delta_1 = 0.5
+
+[Disorder]
+#  Various disorder types can be used
+type = anderson_gaussian
+# Disorder strength
+V0 = 0.2
+
 [Wavefunction]
 # Either plane_wave or gaussian_wave_packet
 initial_state = plane_wave
 k_0_over_2_pi_1 = 0.1
-k_0_over_2_pi_2 = 0.0
+
+[Spectral]
+resolution = 0.01
+e_min= -1.
+e_max= 10.
+n_kpm = 1000
 </pre>
 
 The script prints (your output will be slightly different):
@@ -54,27 +71,27 @@ Python script runs on machine : meteor
 Name of python script:  /home/delande/git/and-python/spectral_function/compute_spectral_function.py
 Name of parameter file: /home/delande/git/and-python/spectral_function/params_spectral_function_1d.dat
 
-Python script started on: Mon May  2 08:21:10 2022
+Python script started on: Thu Jan 26 17:46:57 2023
 
 Total number of disorder realizations: 64
 Number of processes: 1
 
-Python script ended on: Mon May  2 08:21:13 2022
-Wallclock time 2.260 seconds
+Python script ended on: Thu Jan 26 17:46:58 2023
+Wallclock time 0.960 seconds
 
-CHE time             = 1.865
-Max nonlinear phase  = 0.000
-Max order            = 12
-Expect time          = 0.124
-Dummy time           = 0.106
-Number of ops        = 1.4969e+10
-Total_CPU time       = 2.260
+KPM time             = 0.604
+KPM nops             = 1.9840e+09
+SPECTRUM time        = 0.349
+SPECTRUM nops        = 4.9325e+08
+Dummy time           = 0.006
+Total number of ops  = 2.4772e+09
+Total CPU time       = 0.960
+(base) delande@meteor:~/git/and-python/spectral_funct
 </pre>
-It creates 2 files:
+It creates 1 file:
 * _spectral_function.dat_, containing the spectral function.
-* _temporal_autocorrelation.dat_ which contains the averaged <\psi(t=0)|\psi(t)> vs. time t. This file is normally not needed if everything goes well.
 
-_spectral_function.dat_ should contain a peak centered around energy 0.19, maximum around 5.3 and full width at haf maximum around 0.12.
+_spectral_function.dat_ should contain a peak centered around energy 0.19, maximum around 5.3 and full width at half maximum around 0.12.
  
 ### params_density_of_states_1d.dat ###
 The input file is essentially identical to _params_spectral_function_1d.dat_, except for the initial state, which is now a random delta-correlated one:
