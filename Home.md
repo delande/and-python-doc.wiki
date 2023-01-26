@@ -10,6 +10,10 @@ You will find here information on the organisation of the project, both for the 
 The code is hosted on Github, in the repository _and-python_ owned by _delande_. It is now  a public repository, which can be used by anybody. 
 
 In order to clone (=copy) the current version of _and-python_ on your computer, go to the proper directory where you want to install and type:
+ 
+`git clone https://github.com/delande/and-python.git`
+
+If you have already a Github account, you may also use:
 
 `git clone git@github-and-python:delande/and-python.git`
 
