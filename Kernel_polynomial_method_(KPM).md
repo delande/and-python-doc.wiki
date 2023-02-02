@@ -18,4 +18,7 @@ The thesis of Sanjib Ghosh [SG] contains relevant details on the implementation 
 ***
 
 The description which follows is essentially based on [WWAF], with contributions of [HWMSD], [HKM] and [SG] for the temporal propagation.
-# toto
+
+# Basics of the KPM method
+The starting point is that we want to compute the expectation value of an operator which depends on a disordered Hamiltonian H. The operator can be Tr(\delta(H-E)) if one wants to compute a density of states, a diagonal element of of \delta(H-E) for a spectral function, or \exp(-iHt) for the evolution operator. 
+  
