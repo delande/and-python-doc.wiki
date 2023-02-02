@@ -15,3 +15,7 @@ For temporal evolution, see [RM], [HWMSD] and [HKM].
 The thesis of Sanjib Ghosh [SG] contains relevant details on the implementation of the KPM method, also for energy filtering. Although Sanjib used a different software (a pure-C program with a slightly different implementation), most of what is written in [SG] is relevant for the _and-python_ package.
  
 
+***
+
+The description which follows is essentially based on [WWAF], with contributions of [HWMSD], [HKM] and [SG] for the temporal propagation.
+# toto
