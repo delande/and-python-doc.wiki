@@ -3,7 +3,7 @@ The Kernel Polynomial Method (KPM in the following) is a numerical method used i
 Useful references are:
 * [WWAF] A. Weisse, G., Wellein, A. Alvermann and H. Fehske [Rev. Mod. Phys. 78, 275 (2006)](https://link.aps.org/doi/10.1103/RevModPhys.78.275).
 * [HWMSD] A. Holzner, A. Weischselbaum, I. P. McCulloch, U. Schollwoeck and J. von Delft [Phys. Rev. B 83, 195115 (2011)](https://link.aps.org/doi/10.1103/PhysRevB.83.195115).
-* [HKM] J.C. Malimeh, F. Kolley and I. P. McCulloch  [Phys. Rev. B 92, 115130 (2015)](https://link.aps.org/doi/10.1103/PhysRevB.92.115130).
+* [HKM] J.C. Halimeh, F. Kolley and I. P. McCulloch  [Phys. Rev. B 92, 115130 (2015)](https://link.aps.org/doi/10.1103/PhysRevB.92.115130).
 * [WF] A. Weisse and H. Fehske [Lect. Notes Phys. 739, 545 (2008)](https://link.springer.com/chapter/10.1007/978-3-540-74686-7_19).
 * [SG] S. Ghosh, _Momentum signatures of the Anderson transition_, [PhD thesis, NUS Singapore and UPMC Paris (France), 1997](https://scholarbank.nus.edu.sg/handle/10635/137758).
 * [RM] S. Roche and D. Mayou, [Phys. Rev. Lett. 79, 2518 (1997)](https://link.aps.org/doi/10.1103/PhysRevLett.79.2518).
