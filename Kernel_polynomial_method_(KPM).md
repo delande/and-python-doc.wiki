@@ -8,7 +8,7 @@ Useful references are:
 * [SG] S. Ghosh, _Momentum signatures of the Anderson transition_, [PhD thesis, NUS Singapore and UPMC Paris (France), 1997](https://scholarbank.nus.edu.sg/handle/10635/137758).
 * [RM] S. Roche and D. Mayou, [Phys. Rev. Lett. 79, 2518 (1997)](https://link.aps.org/doi/10.1103/PhysRevLett.79.2518).
 
-[WAAF] is a good general reference on KPM. A slightly more detailed version is [WF]. It mainly concentrate on density of states and spectral funnctions.
+[WWAF] is a good general reference on KPM. A slightly more detailed version is [WF]. It mainly concentrate on density of states and spectral funnctions.
 
 For temporal evolution, see [RM], [HWMSD] and [HKM].
 
@@ -20,5 +20,13 @@ The thesis of Sanjib Ghosh [SG] contains relevant details on the implementation 
 The description which follows is essentially based on [WWAF], with contributions of [HWMSD], [HKM] and [SG] for the temporal propagation.
 
 # Basics of the KPM method
-The starting point is that we want to compute the expectation value of an operator which depends on a disordered Hamiltonian H. The operator can be Tr(\delta(H-E)) if one wants to compute a density of states, a diagonal element of of \delta(H-E) for a spectral function, or \exp(-iHt) for the evolution operator. 
-  
+The starting point is that we want to compute the expectation value of an operator which depends on a disordered Hamiltonian H. The operator can be Tr(\delta(H-E)) if one wants to compute a density of states, a diagonal element of \delta(H-E) for a spectral function, or \exp(-iHt) for the evolution operator. 
+
+In general, computing such an operator is a difficult task. In our case, the operator H itself is rather simple in the spatial basis that we use: the disorder is diagonal and the kinetic energy operator (discretized Laplacian) has only few non-zero non-diagonal matrix elements. The basic idea is thus to express the operator which is a function of the Hamiltonian as a power series of the Hamiltonian. While, for e.g. the evolution operator \exp(-iHt), the Taylor series of the exponential could be used, this turns out to be not very efficient and hard to generalize to more complex operator.
+
+The second key ingredient is the use of Chebyshev polynomials as approximations of arbitrary functions. In the simple case of a (sufficiently smooth) real function f(x) of a real variable x in the [-1,1] interval, this is known as the best approximation polynomial of the function f, and can be constructed explicitely, see [WWAF] section 2. One can write:
+  f(x) = \frac{1}{\pi\sqrt{1-x^2}} \left[ \mu_0 + 2 \sum_{n=1}^{\infty}{\mu_n\ T_n(x)}\right]
+with coefficients:
+  \mu_n = \int_{-1}^{1}{f(x)\ T_n(x)\ \mathrm{d}x}
+where T_n is the nth Chebyshev polynomial defined by:
+  T_n(x) = \cos[n \arccos(x)]    
