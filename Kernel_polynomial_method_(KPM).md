@@ -36,3 +36,10 @@ where T_n is the nth Chebyshev polynomial defined by:
 
   T_n(x) = \cos[n \arccos(x)]    
 
+T_n is a polynomial of degree n, obeying the recursion relations:
+  
+  T_0(x) = 1
+
+  T_{-1}(x) = T_1(x) = x
+
+  T_{n+1}(x) = 2xT_n(x) - T_{n-1}(x)
