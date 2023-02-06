@@ -49,4 +49,19 @@ By truncating the series at a finite order, one obtains the best polynomial appr
 It is important to note that the expansion is convergent only in the [-1,1] interval. Outside this interval, the Chebyshev polynomials increase extremely rapidly, spoiling the convergence.
 ***
 How can one use such an expansion for a disordered Hamiltonian H? **Simply by using Chebyshev polynomials of the Hamiltonian itself.**
+
+Suppose for a moment that we have an Hamiltonian H' whose spectrum is entirely included in the [-1,1] interval, and that we want to compute the matrix element:
+
+f(E) = \langle \beta | \delta(E-H') | \alpha \rangle
+
+where \alpha and \beta are some known states in the Hilbert space [such a matrix element is the basis for computing a spectral function or a density of states). We can expand the function f(E) (non-zero only in the [-1,1] interval):
+
+f(E) = \frac{1}{\pi\sqrt{1-E^2}} \left[ \mu_0 + 2 \sum_{n=1}^{\infty}{\mu_n\ T_n(E)}\right]
+
+where the weights \mu_n are given by:
+
+\mu_n = \int_{-1}^1 {\langle \beta | \delta(E-H') | \alpha\rangle\ T_n(E)\ \mathrm{d}E}  = \langle \beta | T_n(H') | \alpha \rangle
+
+
+ 
  
