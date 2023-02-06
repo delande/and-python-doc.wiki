@@ -68,7 +68,10 @@ T_{n+1}(H')|\alpha\rangle = 2H' T_n(H')|\alpha\rangle - T_{n-1}(H') |\alpha \ran
 
 so that it is enough to keep in memory two consecutive vectors (i.e. states in the Hilbert space) T_{n-1}(H')|\alpha\rangle and T_n(H')|\alpha \rangle to generate the \mu_n.
 
-The expensive part of the calculation is the product H' T_n(H')|\alpha\rangle, which involves to apply the Hamiltonian H' onto an arbitrary state T_n(H')|\alpha\rangle. In the spatial basis used in _and-python_, this is a sparse matrix-product operation which involves only few arithmetic operation per vector component. As it is also essentially local, it can be organized in a cache-friendly way.
+The expensive part of the calculation is the product H' T_n(H')|\alpha\rangle, which involves to apply the Hamiltonian H' onto an arbitrary state T_n(H')|\alpha\rangle. In the spatial basis used in _and-python_, this is a sparse matrix-product operation which involves only few arithmetic operations per vector component. As it is also essentially local, it can be organized in a cache-friendly way.
+
+Once the \mu_n are computed, the reconstruction of f(E) is straightforward.
+
 
  
  
