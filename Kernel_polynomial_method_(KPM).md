@@ -46,3 +46,7 @@ T_n is a polynomial of degree n, obeying the recursion relations:
 
 By truncating the series at a finite order, one obtains the best polynomial approximation (in some well defined sense which does not matter here) of the function f(x).
 
+It is important to note that the expansion is convergent only in the [-1,1] interval. Outside this interval, the Chebyshev polynomials increase extremely rapidly, spoiling the convergence.
+***
+How can one use such an expansion for a disordered Hamiltonian H? **Simply by using Chebyshev polynomials of the Hamiltonian itself.**
+ 
