@@ -77,7 +77,7 @@ The expansion in Chebyshev polynmials shares common properties with the Fourier 
 
  f(E) = \frac{1}{\pi\sqrt{1-E^2}} \left[ g_0 \mu_0 + 2 \sum_{n=1}^{N}{g_n\ \mu_n\ T_n(E)}\right]
  
-where the g_n are conveniently chosen coefficients. The possible choices for the g_n's are discussed in [WWAF], section II.C. In the package _and_python_, we use exclusively the so-called Jackson kernel, which is defined by:
+where the g_n are conveniently chosen coefficients. The possible choices for the g_n's are discussed in [WWAF], section II.C. In the package _and-python_, we use exclusively the so-called Jackson kernel, which is defined by:
 
 g_n = \frac{(N+n-1)\cos(\pi n/(N+1)) + \sin(\pi n/(N+1)) \cot (\pi/(N+1))}{N+1}
 
@@ -88,4 +88,4 @@ Basically, the effect of the Jackson kernel is to dams Gibbs oscillations and tr
 The Jackson kernel is systematically used in the _and-python_ package, although different kernels should be easily added.
 
 # Mapping of the Hamiltonian
-
+In general, the spectrum of the Hamiltonian is not included in the [-1,1]. Thus, in order to use the KPM, it is 
