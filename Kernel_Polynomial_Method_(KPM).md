@@ -60,7 +60,7 @@ f(E) = \frac{1}{\pi\sqrt{1-E^2}} \left[ \mu_0 + 2 \sum_{n=1}^{\infty}{\mu_n\ T_n
 
 where the weights \mu_n are given by:
 
-\mu_n = \int_{-1}^1 {\langle \beta | \delta(E-H') | \alpha\rangle\ T_n(E)\ \mathrm{d}E}  = \langle \beta | T_n(H') | \alpha \rangle
+\mu_n = \int_{-1}^1 {\langle \beta | \delta(E-H') | \alpha\rangle\ T_n(E)\ dE}  = \langle \beta | T_n(H') | \alpha \rangle
 
 
  
