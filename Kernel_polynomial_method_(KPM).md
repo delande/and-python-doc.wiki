@@ -43,3 +43,6 @@ T_n is a polynomial of degree n, obeying the recursion relations:
   T_{-1}(x) = T_1(x) = x
 
   T_{n+1}(x) = 2xT_n(x) - T_{n-1}(x)
+
+By truncating the series at a finite order, one obtains the best polynomial approximation (in some well defined sense which does not matter here) of the function f(x).
+
