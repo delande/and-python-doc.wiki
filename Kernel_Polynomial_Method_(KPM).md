@@ -99,5 +99,12 @@ a = (Emax-Emin)/2
 b = (Emax+Emin)/2
 
 such that the spectrum of H' is entirely in the [-1,1] interval and its eigenstates are the same than those of H.
-One can then strightforwardly use the Chebyshev expansion for the operator H'. The expensive operation of multiplying an arbitrary state by the operator H' boils down to multiplication by H combined with a shift and a global multpilicative factor, the expensive part being the multiplication by H.
+One can then strightforwardly use the Chebyshev expansion for the operator H'. The expensive operation of multiplying an arbitrary state by the operator H' boils down to multiplication by H combined with a shift and a global multpilicative factor, the expensive part being the multiplication by H. In other words, the operation:
 
+|\phi_{n+1}\rangle = 2H' |\phi_n\rangle - |\phi{n-1}\rangle
+
+is replaced by:
+
+|\phi_{n+1}\rangle = 2H/a  |\phi_n\rangle - 2b/a |\phi_n\rangle - |\phi{n-1}\rangle
+
+#Temporal evolution
