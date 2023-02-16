@@ -88,4 +88,15 @@ Basically, the effect of the Jackson kernel is to dams Gibbs oscillations and tr
 The Jackson kernel is systematically used in the _and-python_ package, although different kernels should be easily added.
 
 # Mapping of the Hamiltonian
-In general, the spectrum of the Hamiltonian is not included in the [-1,1]. Thus, in order to use the KPM, it is 
+In general, the spectrum of the Hamiltonian is not included in the [-1,1]. Thus, in order to use the KPM, it is necessary to rescale the original Hamiltonian H. Following [WWAF], section II.B.1, we consider an interval [Emin,Emax] containing the spectrum of H. Emin and Emax **MUST** contain all the spectrum of H, that is Emin (resp. Emax) must be smaller (resp. larger) than the lowest (resp. largest) eigenvalue of H. We then define the shifted and rescaled operator H':
+
+H' = (H-b)/a
+
+where:
+
+a = (Emax-Emin)/2
+
+b = (Emax+Emin)/2
+
+such that the spectrum of H' is entirely in the [-1,2] interval and its eigenstates are the same than those of H.
+
