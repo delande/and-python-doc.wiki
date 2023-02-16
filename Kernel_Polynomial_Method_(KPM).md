@@ -107,4 +107,4 @@ is replaced by:
 
 |\phi_{n+1}\rangle = 2H/a  |\phi_n\rangle - 2b/a |\phi_n\rangle - |\phi{n-1}\rangle
 
-#Temporal evolution
+# Temporal evolution
