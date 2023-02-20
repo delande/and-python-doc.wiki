@@ -112,6 +112,39 @@ which starts from a wavefunction localized on a single site rather than a delta-
 
 
 ### params_density_of_states_2d.dat ###
-This is a similar example in dimension 2, which runs in less than 1 second. It produces again _density_of_states.dat_. 
+This is a similar example in dimension 2, which runs in less than 1 second (10 times faster than the previous version). It produces again _density_of_states.dat_. 
 
 The shape of the density of states is very different from the 1d case. It extends slightly below and above the zero-disorder interval [0,2/delta_1^2+2/delta_2^2=16], is essentially flat at low energy, with the remnant of the Van Hove singularity at energy 8.
+
+### params_density_of_states_3d.dat ###
+This is a similar example in dimension 3, with a low energy resolution. It showa the remnants of the Van Hove singluarities at energies 8 and 16. 
+
+### params_spectral_function_3d.dat ###
+This is a more realistic example, for a Konstanz type of disorder (speckle on-site distribution with spatial Gaussian correlations) with V0=0.5 and k0=0.
+
+It takes longer to run (more than a minute on my computer):
+<pre> 
+Python script runs on machine : meteor
+Name of python script:  /home/delande/git/and-python/spectral_function/compute_spectral_function.py
+Name of parameter file: /home/delande/git/and-python/spectral_function/params_spectral_function_3d.dat
+
+Python script started on: Mon Feb 20 18:30:19 2023
+
+Total number of disorder realizations: 640
+Number of processes: 1
+
+Python script ended on: Mon Feb 20 18:31:26 2023
+Wallclock time 66.325 seconds
+
+KPM time             = 48.020
+KPM nops             = 5.6250e+11
+SPECTRUM time        = 17.918
+SPECTRUM nops        = 1.4001e+11
+Dummy time           = 0.356
+Total number of ops  = 7.0251e+11
+Total CPU time       = 66.325
+</pre>
+
+The spectral function in _spectral_function.dat_ is centered around energy 0.31, with maximum around 15, and width around 0.04. Note the non-Lorentzian shape with a tail towards large energies (the center of mass of the spectral function is at energy E=V0=0.5). 
+
+Here, I chose the order of the Chebyshev expansion _n_kpm_=2500, while the default value is 6250, saving a significant amount of CPU time.
