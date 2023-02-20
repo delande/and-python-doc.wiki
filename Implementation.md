@@ -23,15 +23,15 @@ The list of standard Python modules used is:
 
 All these modules are very standard, available on any reasonnable installation of Python. I recommend to use [anaconda](https://www.anaconda.com/).
 
-In addition, some less standard modules can be used. They should all be optional, but this is not fully implemented yet. These are:
-* [numba](https://numba.pydata.org/) This speeds up very significantly pure Python code using Numpy or Scipy. Very easy to use as you only have to add a decorator like `@numba.jit(nopython=True,fastmath=True,cache=True)` before the defintion of a function. It is used in the [Hamiltonian](Hamiltonian.py) and [Propagation](Propagation.py) modules. If numba is not available on your computer (producing an error at execution), you can remove all the `import numba` and `@numba.jit(nopython=True,fastmath=True,cache=True)` lines and you will have a working version.
-* [ctypes](https://docs.python.org/3/library/ctypes.html) This module makes it possible to interface Python woth a pure C code. If used in the computationally intensive parts, it may speed up things by one order of magnitude. See section [C_interface](C_interface) for details. This module should be made optional, but it is not at the moment.
-* mkl, mkl_random and mkl_fft. These 3 modules are optional, the software works without them. The mkl module is only used to set the number of OpenMP threads, it is probably useless.
+In addition, some less standard modules can be used. They are optional, so that the _and-python_ package will work without them (it automatically detects if they are present). These are:
+* [numba](https://numba.pydata.org/) This speeds up very significantly pure Python code using Numpy or Scipy. Very easy to use as you only have to add a decorator like `@numba.jit(nopython=True,fastmath=True,cache=True)` before the defintion of a function. It is used in the [Hamiltonian](Hamiltonian.py) and [Propagation](Propagation.py) modules. If numba is not available on your computer, it uses a standard Python implementation.
+* [ctypes](https://docs.python.org/3/library/ctypes.html) This module makes it possible to interface Python with a pure C code. If used in the computationally intensive parts, it may speed up things by one order of magnitude. See section [C_interface](C_interface) for details. 
+* mkl, mkl_random and mkl_fft. The mkl module is only used to set the number of OpenMP threads, it is probably useless.
 If the mkl_random module is present, the MKL random number generator is used. If not,
 the program uses numpy.random, which has roughly the same speed.
 If the mkl_fft module is present, most FFTs (the ones which use a lot of CPU time) 
 are performed using the MKL FFT routines. If not present, the program uses numpy.fft,
-which is a bit slower.
+which is a bit slower. In a future version, it will be probably better to try to use [Pyfftw](https://pypi.org/project/pyFFTW/) which is apparently faster and has a syntax very close to numpy.fft. 
 
 ***
 All the _and-python_ software is available from one internal module named anderson, so that any program using the software should have the line:
