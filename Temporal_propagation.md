@@ -20,25 +20,25 @@ algorithm.
 
 ### Schroedinger equation
 
-In the non-interacting case, the evolution operator over time dt is exp(-i*H*dt)
+In the non-interacting case, the evolution operator over time t is exp(-i*H*t)
 so that:
 
-`\psi(dt) = \exp{-iHdt}\psi(t=0)`
+`\psi(t) = \exp{-iHt}\psi(t=0)`
 
 The evolution operator is never explicitly built, but it can formally be written
-as an infinite series of Chebyshev polynomials of H. The coefficients of theis 
+as an infinite series of Chebyshev polynomials of H, see [Kernel Polynomial Method](https://github.com/delande/and-python-doc/wiki/Kernel_Polynomial_Method_(KPM)#temporal-evolution). The coefficients of theis 
 series decay with the order, so that the series can be efficiently propagated.
 Thanks to the recurrence relations between Chebyshed polynomials, it is possible
-to build recursively \psi(dt). If the series is truncated at order N, 
+to build recursively \psi(t). If the series is truncated at order N, 
 the calculation involves N matrix vector products of the type H|\phi>. 
 Because of the sparse  structure of H, this can be computed efficiently. 
-The number of terms in the series is roughly range(H)*dt, 
-where range(H)=E_max_E_min is the spectral range of the 
-Hamiltonian. This is valid when N is large, for smaller range(H)*dt, N has to be 
+The number of terms in the series is roughly range(H)*t, 
+where range(H)=Emax_Emin is the spectral range of the 
+Hamiltonian. This is valid when N is large, for smaller range(H)*t, N has to be 
 taken slightly larger. As the CPU time 
 needed scales like N, the cost of propagating over a long time (by chaining many
 elementary Chebyshev propagations) is almost independent of the time step, provided
-range(H)*dt is >> 1. A basic rule of thumb is not to take time steps making N 
+range(H)*t >> 1. A basic rule of thumb is not to take time steps making N 
 smaller than 10.
 
 ### Gross-Pitaevskii
