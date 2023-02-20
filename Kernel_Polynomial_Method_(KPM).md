@@ -156,5 +156,6 @@ In order to save some memory bandwidth, the sum is computed using the [Clenshaw 
 The Bessel functions J_n(at) decrease quickly when n is large, so that the sum is rapidly converging, without any trick to avoid Gibbs oscillations. The code automatically truncates the series depending on the requested accuracy. Roughly, J_n(at) becomes exponentially small when n>|at|, so that the numer of terms in the series is essentially proportional to time t. If one wants to compute the evolution over a long time t, it is possible to do it directly with a large order in the Chebyshev expansion (which is numerically stable) or do it in p steps of duration t/p (with p an integer); altogether, the CPU time is almost the same for the two methods (avoid nevertheless too small steps).
 
 # Lower and upper energy bounds
-As discussed above, it is 
+As discussed above, it is of utmost importance to make sure that the energy spectrum of the Hamiltonian H is entirely contained in the interval [Emin,Emax]. Otherwise, any quantity computed with the KPM method will be exponentially diverging with the method order. If, in your calculation, you observe that the spectral function or the density of states takes huge values near the edges of [Emin,Emax], it is almost certainly because you underestimated Emax or overestimated Emin. Similarly, if the temporal evolution is not unitary (the norm of the state increases with time), almost surely an eigenvalue of H is not in the [Emin,Emax] interval.
+
 
