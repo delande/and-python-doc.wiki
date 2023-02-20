@@ -25,7 +25,7 @@ All these modules are very standard, available on any reasonnable installation o
 
 In addition, some less standard modules can be used. They are optional, so that the _and-python_ package will work without them (it automatically detects if they are present). These are:
 * [numba](https://numba.pydata.org/) This speeds up very significantly pure Python code using Numpy or Scipy. Very easy to use as you only have to add a decorator like `@numba.jit(nopython=True,fastmath=True,cache=True)` before the defintion of a function. It is used in the [Hamiltonian](Hamiltonian.py) and [Propagation](Propagation.py) modules. If numba is not available on your computer, it uses a standard Python implementation.
-* [ctypes](https://docs.python.org/3/library/ctypes.html) (and the companion module [numpy.ctypeslib(https://numpy.org/doc/stable/reference/routines.ctypeslib.html)). This module makes it possible to interface Python with a pure C code. If used in the computationally intensive parts, it may speed up things by one order of magnitude. See section [C_interface](C_interface) for details. 
+* [ctypes](https://docs.python.org/3/library/ctypes.html) (and the companion module [numpy.ctypeslib](https://numpy.org/doc/stable/reference/routines.ctypeslib.html)). This module makes it possible to interface Python with a pure C code. If used in the computationally intensive parts, it may speed up things by one order of magnitude. See section [C_interface](C_interface) for details. 
 * mkl, mkl_random and mkl_fft. The mkl module is only used to set the number of OpenMP threads, it is probably useless.
 If the mkl_random module is present, the MKL random number generator is used. If not,
 the program uses numpy.random, which has roughly the same speed.
