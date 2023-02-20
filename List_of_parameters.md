@@ -56,16 +56,15 @@ a 2-component spinor. Currently tested only in dimension 1.
 
 ### **[Wavefunction]** section
 * _initial_state_: string, mandatory. The initial wavefucntion before temporal propagation or for the calculation of a spectral function. The following types are supported:
-<pre>
-plane_wave: a plane wave characterized by its momentum (=wave vector).
-gaussian_wave_packet: a Gaussian wave packet charaterized by its average momentum and its width along each spatial dimension.
+** plane_wave: a plane wave characterized by its momentum (=wave vector).
+** gaussian_wave_packet: a Gaussian wave packet charaterized by its average momentum and its width along each spatial dimension.
 chirped_wave_packet: like a Gaussian wave packet, but with additional chirp along each direction.
 random: a state with complex Gaussian random amplitude on each site. Should be used for computing the density of states.
 gaussian_with_speckle: the sum of a standard gaussian wavepacket and of a speckle gaussian wavepacket. The speckle component is simply the standard gausian wavepacket multiplied by a complex Gaussian random number.
 gaussian_randomized: a spatially Gaussian enveloppe, but with complex Gaussian random amplitude on each site. Do not use, unless you konw exactly what you are doing.
 point: a state localized on a single site, at the origin (used for computing a density of states, but superseeded by random).
 multi_point: for debugging only. A state localized on a sub-grid. Do not use, unless you know exactly what you are doing.
-</pre>
+
 * _k0_over_2_pi_1_, _k0_over_2_pi_2_...: float, mandatory for _plane_wave_, _gaussian_wave_packet_ and _chirped_wave_packet_. This is the wavevector (divided by 2*pi) along each axis. It should be compatible with periodic boundary conditions, that is _k0_over_2_pi_*_size_ 
 should be an integer along each axis. It is rounded (i.e. modified) so that this condition is met. 
 * _sigma_0_1_, _sigma_0_2_...: float, mandatory for _gaussian_wave_packet_, _chirped_wave_packet_ and _gaussian_randomized_. This is the size of the wavepacket along each direction, so that the modulus (not squared) of the wavefunction is proportional to exp(-0.5*x^2/sigma_0^2) along each axis. 
