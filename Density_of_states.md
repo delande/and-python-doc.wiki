@@ -10,4 +10,6 @@ If we assume that the disorder is statistically invariant by tranlation, the ave
 
 <img src="https://render.githubusercontent.com/render/math?math=\Large{\nu(E)=<\bf{r}|\overline{\delta(H-E)}|\bf{r}>=A_\bf{r}(E)}">
 
-The density of states is thus nothing but the spectral function for an initial state being a delta-function at any point in space. 
+The density of states is thus nothing but the spectral function for an initial state being a delta-function at any point in space. This is the method used by the script _compute_spectral_function.py_ when the initial state type _point_ is chosen.
+
+A better method is to additionally average over the position \bf{r}. This can be done by using an initial state with random spatially uncorrelated values of the wavefunction on all sites. This is what is done when the initial state type _random_ is chosen. This is the recommended setting for computing the density of states.
