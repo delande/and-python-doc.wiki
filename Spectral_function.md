@@ -26,11 +26,9 @@ state.
 
 From its definition, the spectral function computed for the state \psi(0) is exactly equal to the spectral function computed for the initial state \psi(t). In other words, it is preserved during the temporal evolution.
 
-One has to specify the required energy resolution (which will give the total
-propagation time 2\pi/energy_resolution) and the total energy range: because of 
-the performed FFT, the spectrum is folded in an interval Delta E = 2\pi/dt,
-where dt is the elementary time step for propagation. Thus, the program uses 
-dt=2\pi/energy_range. The spectrum is output in the energy range chosen by the user.
+One has to specify the required energy resolution and the total energy range [Emin,Emax]. As explained in [Kernel Polynomial Method](https://github.com/delande/and-python-doc/wiki/Kernel_Polynomial_Method_(KPM)#lower-and-upper-energy-bounds), the interval [Emin,Emax] **MUST** contain all the energy spectrum of the Hamiltonian (for all disorder realizations), otherwise a disaster is guaranteed. This is contrast with the previous implementation using the Fourier transform of the temporal propagation, where the spectrum was folded in the requested energy range. Here, the spectrum is output in the energy range [Emin,Emax] chosen by the user. The _and_-python_ package has a naive check of the [Emin,Emax] values provided by the use and will stop the computation if he detects that the energy range is obviously too narrow.
+
+The energy resolution is the elementary energy step over which the spectral function is computed. 
 
 
 
