@@ -41,7 +41,7 @@ There are several possible definitions of the spectral function, depending on ho
 
 [f4]: http://chart.apis.google.com/chart?cht=tx&chl=A_\psi(E)=\langle\psi|\overline{\delta(H-E-g\alpha|\psi(\mathbf{r})|^2)}|\psi\rangle
 
-whwere \alpha is an arbitrary real number.
+where \alpha is an arbitrary real number.
 
 For \alpha=0, one is back to the original Schroedinger definition.
 
@@ -55,4 +55,4 @@ is not preserved during the temporal evolution.
 
 Another solution is to choose \alpha=1/2, which ensures energy conservation...
 
-Which choice is the best is not clear|-(.
+Which choice is the best one is not clear|-(.
