@@ -39,7 +39,7 @@ There are several possible definitions of the spectral function, depending on ho
 
 ![f4]
 
-[f4]: http://chart.apis.google.com/chart?cht=tx&chl=A_\psi(E)=\langle\psi|\overline{\delta(H-E-g\alpha|\psi(\mathbf{r})|^2)}|\psi\rangle
+[f4]: http://chart.apis.google.com/chart?cht=tx&chl=A_\psi(E)=\langle\psi|\overline{\delta(H-E-\alpha g|\psi(\mathbf{r})|^2)}|\psi\rangle
 
 That is define the function C(t) by:
 
