@@ -56,14 +56,14 @@ a 2-component spinor. Currently tested only in dimension 1.
 
 ### **[Wavefunction]** section
  _initial_state_: string, mandatory. The initial wavefucntion before temporal propagation or for the calculation of a spectral function. The following types are supported:
-* plane_wave: a plane wave characterized by its momentum (=wave vector).
-* gaussian_wave_packet: a Gaussian wave packet charaterized by its average momentum and its width along each spatial dimension.
-* chirped_wave_packet: like a Gaussian wave packet, but with additional chirp along each direction.
-* random: a state with complex Gaussian random amplitude on each site. Should be used for computing the density of states.
-* gaussian_with_speckle: the sum of a standard gaussian wavepacket and of a speckle gaussian wavepacket. The speckle component is simply the standard gausian wavepacket multiplied by a complex Gaussian random number.
-* gaussian_randomized: a spatially Gaussian enveloppe, but with complex Gaussian random amplitude on each site. Do not use, unless you konw exactly what you are doing.
-* point: a state localized on a single site, at the origin (used for computing a density of states, but superseeded by random).
-* multi_point: for debugging only. A state localized on a sub-grid. Do not use, unless you know exactly what you are doing.
+* _plane_wave_: a plane wave characterized by its momentum (=wave vector).
+* _gaussian_wave_packet_: a Gaussian wave packet charaterized by its average momentum and its width along each spatial dimension.
+* _chirped_wave_packet_: like a Gaussian wave packet, but with additional chirp along each direction.
+* _random_: a state with complex Gaussian random amplitude on each site. Should be used for computing the density of states.
+* _gaussian_with_speckle_: the sum of a standard gaussian wavepacket and of a speckle gaussian wavepacket. The speckle component is simply the standard gausian wavepacket multiplied by a complex Gaussian random number.
+* _gaussian_randomized_: a spatially Gaussian enveloppe, but with complex Gaussian random amplitude on each site. Do not use, unless you konw exactly what you are doing.
+* _point_: a state localized on a single site, at the origin (used for computing a density of states, but superseeded by random).
+* _multi_point_: for debugging only. A state localized on a sub-grid. Do not use, unless you know exactly what you are doing.
 
 Other parameters are:
 * _k0_over_2_pi_1_, _k0_over_2_pi_2_...: float, mandatory for _plane_wave_, _gaussian_wave_packet_ and _chirped_wave_packet_. This is the wavevector (divided by 2*pi) along each axis. It should be compatible with periodic boundary conditions, that is _k0_over_2_pi_*_size_ 
