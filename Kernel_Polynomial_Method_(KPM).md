@@ -158,4 +158,8 @@ The Bessel functions J_n(at) decrease quickly when n is large, so that the sum i
 # Lower and upper energy bounds
 As discussed above, it is of utmost importance to make sure that the energy spectrum of the Hamiltonian H is entirely contained in the interval [Emin,Emax]. Otherwise, any quantity computed with the KPM method will be exponentially diverging with the method order. If, in your calculation, you observe that the spectral function or the density of states takes huge values near the edges of [Emin,Emax], it is almost certainly because you underestimated Emax or overestimated Emin. Similarly, if the temporal evolution is not unitary (the norm of the state increases with time), almost surely an eigenvalue of H is not in the [Emin,Emax] interval.
 
+In the absence of disorder, the energy spectrum is Emin=0 and Emax=2.0*one_over_mass*\sum_{i=1}^d 1.0/\delta_i^2. Note that is for a standard Hamiltonian and is more complex when spin-orbit interaction is added. A safe estimate in the presence of disorder is Emin=min(potential) and Emax= 2.0*one_over_mass*\sum_{i=1}^d 1.0/\delta_i^2 + max(potential). Tighter bounds can often be found, but depend on the disorder properties. If the disorder distribution does not have a long tail, the safe estimate is often sufficient. There is a routine _energy_range_
+to determine bounds for Emin and Emax. It has an optional argument _accurate_. When False, it uses the naive estimate. When True, it uses more accurate estimates, but costs a little more CPU time.
+
+ 
 
