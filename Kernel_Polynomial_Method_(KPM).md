@@ -112,3 +112,21 @@ is replaced by:
 |\phi_{n+1}\rangle = 2H/a  |\phi_n\rangle - 2b/a |\phi_n\rangle - |\phi_{n-1}\rangle
 
 # Temporal evolution
+The evolution operator over time t is:
+
+U(t) = \exp{-iHt}
+
+which can be rewritten using the scaled Hamiltonian H' as:
+
+U(t) = \exp{-ibt} U'(t'H')
+
+where t'=at and U' is the evolution operator for H':
+
+U'(t') = \exp{-it'H'}
+
+Using a simple Fourier transform, one can calculate the evolution operator from the spectral properties of H':
+
+U'(t') = \int_{-1}^{1} dE \ \delta(E-H') \exp{-iEt'}
+
+which uses the fact that the spectrum of H' is in [-1,1].
+By inserting the [toto](https://github.com/delande/and-python-doc/wiki/Kernel_Polynomial_Method_(KPM))
