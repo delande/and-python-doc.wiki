@@ -130,3 +130,15 @@ U'(t') = \int_{-1}^{1} dE \ \delta(E-H') \exp{-iEt'}
 
 which uses the fact that the spectrum of H' is in [-1,1].
 By inserting the last equation of the [Basis of the KPM method section](https://github.com/delande/and-python-doc/wiki/Kernel_Polynomial_Method_(KPM)/#basics-of-the-kpm-method), one obtains:
+
+U'(t') = \int_{-1}^{1}{ dE\ \exp{-iEt'}\ \frac{1}{\pi \sqrt{1-E^2}} \left[ 1 + 2 \sum_{n=1}^{\infty} T_n(H') T_n(E) \right]}
+
+The integral over E is simple:
+
+c_n(t') = \int_{-1}^{1}{ dE\ \exp{-iEt'}\ \frac{1}{\pi \sqrt{1-E^2}} T_n(E)} = (-i)^n\ J_n(t')
+
+where J_n is the standard Bessel function. One thus obtains:
+
+U'(t') = c_0(t') + 2 \sum_{n=1}^{\infty} c_n(t') T_n(H')
+
+  
