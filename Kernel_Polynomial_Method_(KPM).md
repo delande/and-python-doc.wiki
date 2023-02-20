@@ -72,6 +72,10 @@ The expensive part of the calculation is the product H' T_n(H')|\alpha\rangle, w
 
 Once the \mu_n are computed, the reconstruction of f(E) is straightforward.
 
+More generally, independently of the states \alpha and \beta, one has the useful identity:
+
+\delta(E-H') = \frac{1}{\pi\sqrt{1-E^2}} \left[ 1 + 2 \sum_{n=1}^{\infty}{T_n(H')\ T_n(E)}\right]
+
 # Gibbs oscillations
 The expansion in Chebyshev polynmials shares common properties with the Fourier series. When truncating a Fourier series, it is well known that spurious oscillations - known as Gibbs oscillations - may take place. This is especially true when the functions involved are not sufficiently smooth. This is clearly the case for the spectral function which involves a singular \delta function. Thus, truncating abruptly the expansion of f(E) by setting all \mu_n for n>N to zero results in unwanted oscillations. A workaround is to "smoothly" damp the \mu_n coefficients, modifying the expansion of f(E) so that:
 
