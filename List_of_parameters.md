@@ -21,16 +21,16 @@ This page describes the available parameters in a parameter file, listed by sect
 * _use_mkl_random_: boolean, optional (default: True). Whether to use the MKL library for Random Number generation. If False, or if the MKL library is not found, the _numpy.random_ routines are used.
 
 ### **[Disorder]** section
-* _type_: string, optional (default: anderson_gaussian). The disorder type. The known types are:
-<pre>
-anderson_gaussian: Gaussian distribution on each site, uncorrelated.
-anderson_uniform: Uniform distribution on each site, uncorrelated.
-anderson_cauchy: Cauchy (Lorentzian) distribution on each site, uncorrelated (not tested).
-regensburg: Gaussian distribution on each site, with Gaussian spatial correlation function.
-konstanz: speckle (Rayleigh) distribution on each site, with Gaussian spatial correlation function.
-nice: same as anderson_uniform, with additional non-diagonal disorder. Works only in dimension 1, without spin.
-</pre>
+_type_: string, optional (default: anderson_gaussian). The disorder type. The known types are:
+* anderson_gaussian: Gaussian distribution on each site, uncorrelated.
+* anderson_uniform: Uniform distribution on each site, uncorrelated.
+* anderson_cauchy: Cauchy (Lorentzian) distribution on each site, uncorrelated (not tested).
+* regensburg: Gaussian distribution on each site, with Gaussian spatial correlation function.
+* konstanz: speckle (Rayleigh) distribution on each site, with Gaussian spatial correlation function.
+* nice: same as anderson_uniform, with additional non-diagonal disorder. Works only in dimension 1, without spin.
 Other types, such as _speckle_ or _singapore_, are not yet implemented.
+
+Other parameters are:
 * _correlation_length_: float, optional (defautl:0.0). The correlation length for correlated disorder types. Isotropic in the current version, but anistropic should be added. For Gaussian correlation, the spatial correlation function is proportional to exp(-0.5*r^2/(correlation_length)^2).
 * _V0_: float, optional (default: 0.0). **The disorder strength**. For uniform distribution, the random disorder is chosen uniformly in [-V0/2,V0/2]. For Gaussian distribution, it is a normal distribution with zero mean and V0^2 variance, i.e. P(V)=exp(-0.5*V^2/V0^2)/sqrt(2*pi*V0^2). Takes automatically into account the correlation length for correlated potentials.
 * _non_diagonal_disorder_strength_: float, optional (default: 0.0). The non diagonal disorder strength for the _nice_ disorder type.
@@ -65,6 +65,7 @@ a 2-component spinor. Currently tested only in dimension 1.
 * point: a state localized on a single site, at the origin (used for computing a density of states, but superseeded by random).
 * multi_point: for debugging only. A state localized on a sub-grid. Do not use, unless you know exactly what you are doing.
 
+Other parameters are:
 * _k0_over_2_pi_1_, _k0_over_2_pi_2_...: float, mandatory for _plane_wave_, _gaussian_wave_packet_ and _chirped_wave_packet_. This is the wavevector (divided by 2*pi) along each axis. It should be compatible with periodic boundary conditions, that is _k0_over_2_pi_*_size_ 
 should be an integer along each axis. It is rounded (i.e. modified) so that this condition is met. 
 * _sigma_0_1_, _sigma_0_2_...: float, mandatory for _gaussian_wave_packet_, _chirped_wave_packet_ and _gaussian_randomized_. This is the size of the wavepacket along each direction, so that the modulus (not squared) of the wavefunction is proportional to exp(-0.5*x^2/sigma_0^2) along each axis. 
