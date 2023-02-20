@@ -19,6 +19,9 @@ This page describes the available parameters in a parameter file, listed by sect
 * _one_over_mass_: float, optional (default: 1.0). The inverse of the mass is the kinetic energy of the system p^2/2m. _one_over_mass_=2.0 together wtith _delta_i_=1.0 might be useful for simulating the Anderson model 
 * _use_mkl_fft_: boolean, optional (default: True). Whether to use the MKL library for Fast Fourier transforms. If False, or if the MKL library is not found, the _numpy.fft_ routines are used.
 * _use_mkl_random_: boolean, optional (default: True). Whether to use the MKL library for Random Number generation. If False, or if the MKL library is not found, the _numpy.random_ routines are used.
+* _reproducible_randomness_: boolean, optional (default: True). If True, the same randomness is generated for each run of the program, both for the disorder and for the initial state (if its type is such that it has some randomness). The same results should be obtained for each run of the program, including for the serial version  or the MPI version. If False, a random seed for the RNG is used for each run, producing a slightly different result.
+* _custom_seed_: integer, optional (default: 0). If _reproducible_randomness is False, this parameter is ignored. If it is True, the seed used for RNG is chosen as 1234+_custom_seed_ for the generation of the disorder and 2345+_custom_seed_ for the generation of the initial state (if it is a type that has some tandom properties).
+ 
 
 ### **[Disorder]** section
 _type_: string, optional (default: anderson_gaussian). The disorder type. The known types are:
