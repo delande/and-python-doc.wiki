@@ -153,3 +153,7 @@ where the |\phi_n\rangle are computed recursively:
 
 In order to save some memory bandwidth, the sum is computed using the [Clenshaw trick](https://en.wikipedia.org/wiki/Clenshaw_algorithm).
 
+The Bessel functions J_n(at) decrease quickly when n is large, so that the sum is rapidly converging, without any trick to avoid Gibbs oscillations.The code automatically truncates the series depending on the requested accuracy. Roughly, J_n(at) becomes exponentially small when n>|at|, so that the numer of terms in the series is essentially proportional to time t. If one wants to compute the evolution over a long time t, it is possible to do it directly with a large order in the Chebyshev expansion (which is numerically stable) or do it in p steps of duration t/p (with p an integer); altogether, the CPU time is almost the same for the two methods (avoid nevertheless too small steps).
+
+
+
