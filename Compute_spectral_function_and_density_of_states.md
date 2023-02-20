@@ -86,7 +86,6 @@ SPECTRUM nops        = 4.9325e+08
 Dummy time           = 0.006
 Total number of ops  = 2.4772e+09
 Total CPU time       = 0.960
-(base) delande@meteor:~/git/and-python/spectral_funct
 </pre>
 It creates 1 file:
 * _spectral_function.dat_, containing the spectral function.
