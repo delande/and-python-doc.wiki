@@ -18,24 +18,10 @@ and its average value is:
 
 ### Schroedinger equation
 
-The spectral function can be computed by Fourier transform of the autocorrelation
-function:
+In a previous version, the spectral function was computed by Fourier transform of the autocorrelation
+function <\psi(0)|\psi(t)>, with |\psi(t)\rangle computed using the [temporal propagation](https://github.com/delande/and-python-doc/wiki/Temporal_propagation). This is no longer the case, and the spectral function is computed directly using the [Kernel Polynomial Method](https://github.com/delande/and-python-doc/wiki/Kernel_Polynomial_Method_(KPM)), an expansion of the spectral function in Chebyshev polynomials of the energy.
 
-<img src="https://render.githubusercontent.com/render/math?math=\Large{C(t) = <\psi(0)|\psi(t)> = <\psi(0)|\mathrm{e}^{-iHt}|\psi(0)>}">
-
-and:
-
-<img src="https://render.githubusercontent.com/render/math?math=\Large{A_\psi(E)=\frac{1}{\pi}\Re\int_0^{\infty}{\overline{C(t)}\mathrm{e}^{iEt}dt}=\frac{1}{\pi}\Re\int_0^{\infty}{\overline{<\psi(0)|\mathrm{e}^{-iHt}|\psi(0)>}\mathrm{e}^{iEt}dt}}">
-
-<!---
-![f4]
-
-[f4]: http://chart.apis.google.com/chart?cht=tx&chl=A_\psi(E)=\frac{1}{\pi}\Re\int_0^{\infty}{\overline{\langle\psi|\mathrm{e}^{-iHt}|\psi\rangle}\mathrm{e}^{iEt}dt}
--->
-
-\psi(t) is computed using the [Temporal propagation](Temporal_propagation) method.
-For the standard
-spectral function, \psi(0) is a plane wave, but the program allows any initial
+For the standard spectral function, \psi(0) is a plane wave, but the program allows any initial
 state. 
 
 From its definition, the spectral function computed for the state \psi(0) is exactly equal to the spectral function computed for the initial state \psi(t). In other words, it is preserved during the temporal evolution.
@@ -46,8 +32,7 @@ the performed FFT, the spectrum is folded in an interval Delta E = 2\pi/dt,
 where dt is the elementary time step for propagation. Thus, the program uses 
 dt=2\pi/energy_range. The spectrum is output in the energy range chosen by the user.
 
-Note that the CPU time spent in the Fourier transform 
-time->energy is usually negligible.
+
 
 ### Gross-Pitaevskii equation
 
