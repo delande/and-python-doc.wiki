@@ -22,12 +22,12 @@ This page describes the available parameters in a parameter file, listed by sect
 
 ### **[Disorder]** section
 _type_: string, optional (default: anderson_gaussian). The disorder type. The known types are:
-* anderson_gaussian: Gaussian distribution on each site, uncorrelated.
-* anderson_uniform: Uniform distribution on each site, uncorrelated.
-* anderson_cauchy: Cauchy (Lorentzian) distribution on each site, uncorrelated (not tested).
-* regensburg: Gaussian distribution on each site, with Gaussian spatial correlation function.
-* konstanz: speckle (Rayleigh) distribution on each site, with Gaussian spatial correlation function.
-* nice: same as anderson_uniform, with additional non-diagonal disorder. Works only in dimension 1, without spin.
+* _anderson_gaussian_: Gaussian distribution on each site, uncorrelated.
+* _anderson_uniform_: Uniform distribution on each site, uncorrelated.
+* _anderson_cauchy_: Cauchy (Lorentzian) distribution on each site, uncorrelated (not tested).
+* _regensburg_: Gaussian distribution on each site, with Gaussian spatial correlation function.
+* _konstanz_: speckle (Rayleigh) distribution on each site, with Gaussian spatial correlation function.
+* _nice_: same as anderson_uniform, with additional non-diagonal disorder. Works only in dimension 1, without spin.
 Other types, such as _speckle_ or _singapore_, are not yet implemented.
 
 Other parameters are:
@@ -55,7 +55,7 @@ a 2-component spinor. Currently tested only in dimension 1.
 * _g_: float, optional (default: 0.0). If _g_over_volume_ is not present, the parameter _g_ is used as the nonlinear strength in the Gross-Pitaevskii equation.
 
 ### **[Wavefunction]** section
- _initial_state_: string, mandatory. The initial wavefucntion before temporal propagation or for the calculation of a spectral function. The following types are supported:
+ _initial_state_: string, mandatory. The initial wavefunction before temporal propagation or for the calculation of a spectral function. The following types are supported:
 * _plane_wave_: a plane wave characterized by its momentum (=wave vector).
 * _gaussian_wave_packet_: a Gaussian wave packet charaterized by its average momentum and its width along each spatial dimension.
 * _chirped_wave_packet_: like a Gaussian wave packet, but with additional chirp along each direction.
