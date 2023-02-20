@@ -172,9 +172,14 @@ which shows little, except energy conservation.
 * 6 files _g1_intermediate_n.dat_ (with _n_=0,1,2,3,4,5) which contain the g1 function at increasing times. It is flat at _n_=0, and more or exponentially shaped around the origin at longer times.
  
 ### params_2d.dat ###
-This is an example in dimension 2, which runs in few seconds. It produces:
+This is an example in dimension 2, for the Konstanz potential with V0=0.5. which runs in 2 seconds on my computer. It produces:
 * _potential.dat_
 * _potential_correlation.dat_, which is not a delta-peak, but a Gaussian around the origin because this is a Regensburg type of disorder.
 * _dispersion.dat_, again showing energy conservation.
 * _g1_intermediate_n.dat_. For _n_=0, it oscillates in space because of the non-zero initial momentum. For _n_=1, it is more or less isotropic with a structure of rings.
-* _density_intermediate_n.dat_. For _n_=0_, it is flat, as expected. For _n_=1, it displays fluctuations in space, which become smaller if you increase the number of disorder realisations.
+* _density_intermediate_n.dat_. For _n_=0, it is flat, as expected. For _n_=1, it displays fluctuations in space, which become smaller if you increase the number of disorder realisations.
+
+### params_2d_with_spectral_function.dat ###
+This is the same as the previous one, but where the spectral function is additionally computed in _spectral_function_intermediate_n.dat_.
+The CPU is slightly longer (3.3s on my computer). As expected, the spectral function does not depend on time (no interaction).
+
