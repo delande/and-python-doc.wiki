@@ -129,4 +129,4 @@ Using a simple Fourier transform, one can calculate the evolution operator from 
 U'(t') = \int_{-1}^{1} dE \ \delta(E-H') \exp{-iEt'}
 
 which uses the fact that the spectrum of H' is in [-1,1].
-By inserting the [toto](https://github.com/delande/and-python-doc/wiki/Kernel_Polynomial_Method_(KPM))
+By inserting the last equation of the [Basis of the KPM method section](https://github.com/delande/and-python-doc/wiki/Kernel_Polynomial_Method_(KPM)/basis-of-the-kpm-method), one obtains:
