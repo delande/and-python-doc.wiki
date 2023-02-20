@@ -103,7 +103,7 @@ a = (Emax-Emin)/2
 b = (Emax+Emin)/2
 
 such that the spectrum of H' is entirely in the [-1,1] interval and its eigenstates are the same than those of H.
-One can then strightforwardly use the Chebyshev expansion for the operator H'. The expensive operation of multiplying an arbitrary state by the operator H' boils down to multiplication by H combined with a shift and a global multpilicative factor, the expensive part being the multiplication by H. In other words, the operation:
+One can then strightforwardly use the Chebyshev expansion for the operator H'. The expensive operation of multiplying an arbitrary state by the operator H' boils down to multiplication by H combined with a shift and a global multiplicative factor, the expensive part being the multiplication by H. In other words, the operation:
 
 |\phi_{n+1}\rangle = 2H' |\phi_n\rangle - |\phi_{n-1}\rangle
 
@@ -141,4 +141,15 @@ where J_n is the standard Bessel function. One thus obtains:
 
 U'(t') = c_0(t') + 2 \sum_{n=1}^{\infty} c_n(t') T_n(H')
 
-  
+which again involves Chebyshev polynomials of the Hamiltonian which can be efficiently computed.
+
+Usually, one wants to compute the action of the evolution operator on some initial state |\psi_0\rangle, which boils down to:
+
+U(t) |\psi_0\rangle = \exp{-ibt} \left[ J_0(at) |\psi_0\rangle + 2 \sum_{n=1}^{\infty} -i)^n \ J_n(at) |\phi_n\rangle
+
+where the |\phi_n\rangle are computed recursively:
+
+|\phi_{n+1}\rangle = 2H/a  |\phi_n\rangle - 2b/a |\phi_n\rangle - |\phi_{n-1}\rangle
+
+In order to save some memory bandwidth, the sum is computed using the [Clenshaw trick](https://en.wikipedia.org/wiki/Clenshaw_algorithm).
+
