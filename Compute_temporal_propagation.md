@@ -183,3 +183,67 @@ This is an example in dimension 2, for the Konstanz potential with V0=0.5. which
 This is the same as the previous one, but where the spectral function is additionally computed in _spectral_function_intermediate_n.dat_.
 The CPU is slightly longer (3.3s on my computer). As expected, the spectral function does not depend on time (no interaction).
 
+### params_2d_with_spectral_function_and_interaction.dat ###
+This is similar to the previous one, but with interaction g/V=0.01 and a total time 10 times longer. One can see the relaxation of the spectral function towards the thermal equilibrium.
+CPU time is significantly longer, 37s on my machine:
+<pre>
+Python script runs on machine : meteor
+Name of python script:  /home/delande/git/and-python/prop/compute_prop.py
+Name of parameter file: /home/delande/git/and-python/prop/params_2d_with_spectral_function_and_interaction.dat
+
+Python script started on: Tue Feb 21 09:52:28 2023
+
+Total number of disorder realizations: 64
+Number of processes: 1
+
+Python script ended on: Tue Feb 21 09:53:06 2023
+Wallclock time 37.781 seconds
+
+CHE time             = 32.428
+CHE nops             = 1.3021e+11
+Max nonlinear phase  = 0.111
+Max order            = 10
+Expect time          = 0.106
+Expect nops          = 0.0000e+00
+KPM time             = 2.925
+KPM nops             = 2.6752e+09
+SPECTRUM time        = 1.335
+SPECTRUM nops        = 2.4665e+09
+Dummy time           = 0.039
+Total number of ops  = 1.3535e+11
+Total CPU time       = 37.781
+</pre>
+
+When ran with MPI on 8 processes:
+
+mpiexec -n 8 python compute_prop.py params_2d_with_spectral_function_and_interaction.dat
+
+one obtains the same results (!) and:
+<pre>
+Python script runs on machine : meteor
+Name of python script:  /home/delande/git/and-python/prop/compute_prop.py
+Name of parameter file: /home/delande/git/and-python/prop/params_2d_with_spectral_function_and_interaction.dat
+
+Python script started on: Tue Feb 21 09:54:49 2023
+
+Total number of disorder realizations: 64
+Number of processes: 8
+
+Python script ended on: Tue Feb 21 09:54:56 2023
+Wallclock time 7.099 seconds
+
+CHE time             = 47.852
+CHE nops             = 1.3021e+11
+Max nonlinear phase  = 0.111
+Max order            = 10
+Expect time          = 0.165
+Expect nops          = 0.0000e+00
+KPM time             = 4.339
+KPM nops             = 2.6752e+09
+SPECTRUM time        = 2.038
+SPECTRUM nops        = 2.4665e+09
+MPI time             = 1.031
+Dummy time           = 0.057
+Total number of ops  = 1.3535e+11
+Total CPU time       = 56.781
+</pre>
